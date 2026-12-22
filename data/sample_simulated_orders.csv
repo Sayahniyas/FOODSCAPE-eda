@@ -1,0 +1,1201 @@
+order_id,platform,order_date,city,customer_age,previous_orders,food_category,order_hour,payment_method,food_subtotal,discount,delivery_fee,delivery_minutes,rating,cancelled
+SIM-00001,Swiggy,2025-11-17,Hyderabad,47,19,Fast Food,20,Card,389.58,55.56,20,41,4.2,0
+SIM-00002,Zomato,2025-06-24,Bengaluru,26,15,Biryani,20,UPI,650.77,82.76,40,39,3.4,0
+SIM-00003,Zomato,2025-12-26,Bengaluru,21,5,Biryani,22,UPI,471.09,32.91,40,43,3.3,0
+SIM-00004,Swiggy,2025-10-05,Kochi,52,7,Biryani,21,UPI,450.85,25.1,25,46,4.1,0
+SIM-00005,Swiggy,2025-08-26,Kochi,54,15,Biryani,8,Card,555.1,120.64,30,38,1.8,1
+SIM-00006,Zomato,2025-11-26,Chennai,22,1,South Indian,9,Card,583.93,26.57,25,19,3.8,0
+SIM-00007,Swiggy,2025-07-08,Mumbai,22,11,Fast Food,21,UPI,537.54,93.46,30,29,3.5,0
+SIM-00008,Zomato,2025-09-21,Bengaluru,44,16,South Indian,20,UPI,632.92,20.41,30,42,4.6,0
+SIM-00009,Swiggy,2025-04-14,Chennai,19,16,Chinese,16,UPI,511.3,90.48,0,28,3.9,0
+SIM-00010,Swiggy,2025-12-18,Mumbai,50,28,Healthy,19,Cash,445.15,18.19,0,49,3.4,0
+SIM-00011,Zomato,2025-08-16,Hyderabad,57,33,Desserts,22,UPI,605.88,128.92,20,35,3.8,0
+SIM-00012,Zomato,2025-10-13,Kochi,50,25,Healthy,22,Cash,406.37,61.33,40,37,3.4,0
+SIM-00013,Zomato,2025-06-18,Chennai,27,2,Chinese,20,UPI,424.99,8.43,20,46,3.5,0
+SIM-00014,Zomato,2025-11-13,Kochi,26,14,Fast Food,19,UPI,678.24,103.43,40,34,4.3,0
+SIM-00015,Zomato,2025-01-28,Bengaluru,47,25,Fast Food,16,Card,663.29,88.08,25,38,3.5,0
+SIM-00016,Zomato,2025-02-11,Bengaluru,20,20,North Indian,20,UPI,418.77,31.1,20,44,3.5,0
+SIM-00017,Zomato,2025-07-05,Hyderabad,41,16,South Indian,18,UPI,351.97,20.19,40,23,3.5,0
+SIM-00018,Swiggy,2025-09-25,Kochi,37,15,Fast Food,20,Wallet,639.48,101.12,25,31,3.5,0
+SIM-00019,Zomato,2025-10-23,Bengaluru,50,14,North Indian,21,UPI,540.06,88.08,20,43,3.8,0
+SIM-00020,Swiggy,2025-06-10,Bengaluru,26,20,Healthy,10,UPI,467.34,33.64,0,35,4.0,0
+SIM-00021,Zomato,2025-08-26,Bengaluru,50,6,North Indian,8,UPI,371.72,71.66,0,49,2.9,0
+SIM-00022,Swiggy,2025-07-21,Hyderabad,48,18,South Indian,15,UPI,469.75,27.78,0,20,4.7,0
+SIM-00023,Swiggy,2025-12-17,Bengaluru,28,7,Biryani,23,Cash,416.74,6.41,20,19,4.7,0
+SIM-00024,Zomato,2025-08-27,Bengaluru,33,23,North Indian,21,UPI,320.35,42.28,25,43,4.4,0
+SIM-00025,Zomato,2025-06-02,Chennai,20,30,Biryani,13,Wallet,439.36,10.35,20,44,4.0,0
+SIM-00026,Zomato,2025-12-20,Hyderabad,37,17,Biryani,23,Card,459.81,27.99,0,34,4.6,0
+SIM-00027,Swiggy,2025-02-09,Kochi,29,13,North Indian,20,Wallet,363.69,40.58,15,38,5.0,0
+SIM-00028,Zomato,2025-12-26,Mumbai,22,32,Desserts,20,Cash,555.57,35.0,20,43,3.6,0
+SIM-00029,Zomato,2025-02-26,Mumbai,42,23,Desserts,23,Wallet,613.32,29.01,40,29,3.5,0
+SIM-00030,Swiggy,2025-04-16,Hyderabad,42,14,Biryani,9,Card,565.48,87.48,20,28,3.2,0
+SIM-00031,Swiggy,2025-10-27,Chennai,21,1,Biryani,15,UPI,378.56,45.56,0,36,4.9,0
+SIM-00032,Swiggy,2025-09-25,Hyderabad,25,0,Desserts,21,UPI,533.37,98.54,25,42,4.9,0
+SIM-00033,Swiggy,2025-12-21,Chennai,21,7,Fast Food,14,Card,431.69,55.2,40,24,3.6,0
+SIM-00034,Zomato,2025-10-01,Bengaluru,47,8,Chinese,21,UPI,234.64,24.96,30,34,3.7,0
+SIM-00035,Zomato,2025-08-21,Bengaluru,32,25,Desserts,15,Card,520.91,29.94,30,34,4.0,0
+SIM-00036,Swiggy,2025-05-07,Kochi,21,17,Healthy,11,UPI,441.92,77.01,40,38,4.6,0
+SIM-00037,Zomato,2025-01-02,Mumbai,26,34,Fast Food,14,Cash,809.03,35.04,25,36,3.0,0
+SIM-00038,Zomato,2025-02-15,Bengaluru,59,18,Desserts,19,UPI,638.59,34.03,40,31,2.9,0
+SIM-00039,Swiggy,2025-04-19,Bengaluru,28,31,Chinese,13,Wallet,526.67,97.51,0,45,5.0,0
+SIM-00040,Zomato,2025-01-15,Mumbai,47,19,Biryani,12,UPI,457.38,74.58,30,31,4.4,0
+SIM-00041,Swiggy,2025-07-05,Chennai,38,12,Healthy,22,UPI,444.56,59.94,30,31,4.5,0
+SIM-00042,Zomato,2025-10-11,Hyderabad,25,25,South Indian,18,Cash,269.45,2.31,40,22,4.1,0
+SIM-00043,Zomato,2025-12-18,Bengaluru,31,15,South Indian,18,Cash,159.15,4.46,25,30,4.5,0
+SIM-00044,Swiggy,2025-06-28,Bengaluru,18,9,Fast Food,9,Card,289.12,31.8,30,39,2.8,0
+SIM-00045,Swiggy,2025-11-16,Hyderabad,50,16,Fast Food,18,Wallet,412.84,67.79,15,37,3.3,0
+SIM-00046,Zomato,2025-12-26,Chennai,32,23,Fast Food,16,UPI,104.17,10.64,25,41,3.9,0
+SIM-00047,Swiggy,2025-11-10,Kochi,39,13,North Indian,21,Cash,338.35,1.29,20,39,2.3,0
+SIM-00048,Zomato,2025-06-19,Mumbai,24,24,Chinese,14,UPI,382.86,15.52,25,55,3.6,1
+SIM-00049,Zomato,2025-04-29,Chennai,53,34,Fast Food,23,Card,387.69,50.22,30,29,4.0,0
+SIM-00050,Zomato,2025-12-23,Hyderabad,27,14,Fast Food,23,UPI,320.74,48.99,20,21,4.0,0
+SIM-00051,Zomato,2025-03-30,Bengaluru,42,10,Desserts,11,UPI,368.77,2.71,15,27,3.8,0
+SIM-00052,Swiggy,2025-05-31,Chennai,55,14,Biryani,11,Card,678.58,6.47,20,28,3.6,0
+SIM-00053,Swiggy,2025-01-28,Hyderabad,48,29,Desserts,11,Cash,519.32,29.85,30,25,3.0,0
+SIM-00054,Swiggy,2025-10-17,Mumbai,43,6,Biryani,21,UPI,335.95,6.17,30,35,3.9,0
+SIM-00055,Swiggy,2025-08-26,Bengaluru,56,34,Desserts,12,Wallet,409.75,48.85,30,45,3.6,0
+SIM-00056,Swiggy,2025-01-31,Hyderabad,25,14,Fast Food,22,Card,415.75,11.31,0,48,2.9,0
+SIM-00057,Zomato,2025-03-23,Mumbai,59,29,Fast Food,22,UPI,304.81,43.47,30,41,3.8,0
+SIM-00058,Swiggy,2025-07-22,Hyderabad,41,27,North Indian,22,Card,304.63,52.09,30,53,3.6,0
+SIM-00059,Zomato,2025-07-17,Kochi,35,27,South Indian,20,UPI,571.58,122.04,0,33,3.9,0
+SIM-00060,Zomato,2025-10-20,Kochi,28,31,Fast Food,23,UPI,357.03,74.49,20,21,2.8,1
+SIM-00061,Zomato,2025-04-08,Bengaluru,50,6,Biryani,9,Card,255.8,15.38,25,45,4.2,0
+SIM-00062,Zomato,2025-12-04,Kochi,59,20,Desserts,19,UPI,413.53,2.68,20,19,3.4,1
+SIM-00063,Swiggy,2025-06-12,Hyderabad,47,3,North Indian,18,UPI,437.7,31.72,0,27,4.2,0
+SIM-00064,Zomato,2025-10-28,Mumbai,19,10,Fast Food,23,Card,124.09,19.34,15,41,3.3,0
+SIM-00065,Swiggy,2025-03-29,Chennai,38,1,South Indian,21,UPI,413.89,5.45,0,33,3.9,0
+SIM-00066,Swiggy,2025-01-14,Chennai,49,23,Biryani,22,Cash,550.2,43.54,0,32,4.9,0
+SIM-00067,Zomato,2025-01-21,Hyderabad,35,21,Biryani,13,Cash,487.68,31.98,15,25,4.5,0
+SIM-00068,Swiggy,2025-05-17,Chennai,51,25,Fast Food,23,UPI,754.47,36.41,30,34,4.9,0
+SIM-00069,Swiggy,2025-12-14,Chennai,48,6,Fast Food,20,UPI,607.67,94.4,25,43,4.0,0
+SIM-00070,Swiggy,2025-01-18,Chennai,20,11,Chinese,20,UPI,637.34,92.42,20,34,4.5,0
+SIM-00071,Zomato,2025-05-15,Bengaluru,41,23,Fast Food,23,Card,840.01,98.96,30,29,3.0,0
+SIM-00072,Swiggy,2025-02-09,Kochi,25,28,Biryani,19,UPI,533.72,106.94,25,23,4.0,0
+SIM-00073,Swiggy,2025-12-07,Chennai,38,30,Biryani,19,Wallet,444.46,10.09,0,27,4.1,0
+SIM-00074,Swiggy,2025-09-04,Mumbai,34,2,Fast Food,21,UPI,566.06,18.64,15,38,4.6,0
+SIM-00075,Zomato,2025-10-06,Kochi,52,14,Chinese,12,Card,336.11,28.35,15,39,3.5,0
+SIM-00076,Swiggy,2025-09-18,Bengaluru,55,0,North Indian,18,UPI,436.15,62.93,25,27,4.4,0
+SIM-00077,Swiggy,2025-08-28,Bengaluru,37,28,North Indian,14,UPI,322.84,41.48,25,14,4.3,0
+SIM-00078,Swiggy,2025-10-10,Mumbai,41,4,South Indian,11,UPI,479.7,7.81,20,38,4.6,0
+SIM-00079,Zomato,2025-01-03,Chennai,44,28,Chinese,22,Card,322.21,67.94,25,28,4.1,0
+SIM-00080,Zomato,2025-11-12,Chennai,46,5,Healthy,21,Wallet,316.96,21.27,40,42,4.3,0
+SIM-00081,Zomato,2025-09-28,Hyderabad,45,0,Fast Food,18,UPI,482.02,38.07,20,29,3.1,0
+SIM-00082,Swiggy,2025-09-27,Bengaluru,51,30,South Indian,19,UPI,399.34,54.79,25,25,3.2,0
+SIM-00083,Swiggy,2025-05-24,Hyderabad,60,15,North Indian,19,UPI,130.87,27.21,25,35,2.3,0
+SIM-00084,Zomato,2025-10-20,Kochi,53,14,Chinese,21,UPI,201.67,29.4,30,57,4.3,0
+SIM-00085,Zomato,2025-05-20,Kochi,23,22,Biryani,23,Cash,247.91,52.07,30,43,4.2,0
+SIM-00086,Zomato,2025-01-18,Mumbai,38,9,Chinese,23,Wallet,287.55,11.87,30,37,4.4,0
+SIM-00087,Swiggy,2025-11-28,Hyderabad,37,24,Biryani,19,Cash,482.16,65.64,15,37,3.4,0
+SIM-00088,Swiggy,2025-03-27,Kochi,39,15,Biryani,18,UPI,452.84,82.58,20,18,3.8,0
+SIM-00089,Zomato,2025-02-07,Chennai,40,9,North Indian,19,UPI,579.79,64.93,30,26,4.1,0
+SIM-00090,Zomato,2025-08-15,Kochi,48,13,Fast Food,20,Cash,532.92,42.46,20,13,5.0,0
+SIM-00091,Swiggy,2025-03-27,Hyderabad,36,0,Healthy,20,UPI,580.79,125.83,40,50,4.9,0
+SIM-00092,Zomato,2025-11-10,Hyderabad,29,10,Chinese,21,Card,511.26,15.86,20,50,4.3,0
+SIM-00093,Zomato,2025-06-11,Bengaluru,37,20,North Indian,20,UPI,451.45,40.81,25,40,4.0,0
+SIM-00094,Swiggy,2025-01-02,Bengaluru,54,4,Healthy,18,UPI,584.9,112.38,25,35,4.7,0
+SIM-00095,Zomato,2025-12-14,Bengaluru,31,4,Biryani,18,Cash,557.91,110.53,20,22,4.0,0
+SIM-00096,Swiggy,2025-07-07,Bengaluru,18,22,Fast Food,19,UPI,476.41,102.75,30,32,3.9,0
+SIM-00097,Swiggy,2025-04-06,Bengaluru,59,14,Fast Food,11,Wallet,610.66,118.88,0,50,3.7,0
+SIM-00098,Zomato,2025-09-05,Bengaluru,26,4,South Indian,13,UPI,100.0,1.12,25,37,3.2,0
+SIM-00099,Zomato,2025-07-13,Chennai,43,26,Biryani,21,UPI,376.43,77.0,25,31,4.1,0
+SIM-00100,Swiggy,2025-01-11,Mumbai,52,27,Fast Food,19,UPI,374.13,35.24,30,18,3.5,0
+SIM-00101,Zomato,2025-10-05,Hyderabad,29,1,North Indian,15,UPI,592.9,85.0,25,48,4.5,0
+SIM-00102,Swiggy,2025-05-27,Bengaluru,32,7,Desserts,20,UPI,655.71,56.88,40,33,4.6,0
+SIM-00103,Zomato,2025-09-13,Mumbai,30,12,Healthy,22,UPI,202.47,36.24,40,20,5.0,0
+SIM-00104,Swiggy,2025-11-23,Bengaluru,24,25,Biryani,16,Card,631.68,80.04,20,26,3.1,0
+SIM-00105,Zomato,2025-08-11,Mumbai,24,2,South Indian,22,Cash,244.28,45.44,30,25,5.0,0
+SIM-00106,Zomato,2025-09-03,Bengaluru,26,28,North Indian,23,UPI,248.82,10.61,40,35,2.8,0
+SIM-00107,Zomato,2025-04-03,Chennai,37,11,Healthy,21,UPI,384.86,15.66,15,38,3.0,0
+SIM-00108,Zomato,2025-03-28,Bengaluru,40,4,Healthy,21,UPI,372.27,36.07,25,31,3.8,0
+SIM-00109,Swiggy,2025-06-01,Hyderabad,18,30,Fast Food,9,Cash,186.24,0.19,20,41,4.7,0
+SIM-00110,Zomato,2025-11-08,Bengaluru,54,3,Desserts,23,Card,517.48,78.88,25,37,3.9,0
+SIM-00111,Swiggy,2025-07-11,Mumbai,47,4,Fast Food,19,UPI,521.91,33.99,0,44,3.6,0
+SIM-00112,Zomato,2025-05-08,Kochi,21,33,Chinese,23,Card,578.11,70.88,30,33,3.7,0
+SIM-00113,Zomato,2025-10-12,Chennai,54,18,North Indian,21,UPI,354.98,5.47,20,63,2.9,0
+SIM-00114,Swiggy,2025-11-08,Kochi,19,16,North Indian,8,UPI,414.06,15.54,25,29,4.9,0
+SIM-00115,Zomato,2025-11-26,Mumbai,42,24,South Indian,9,UPI,415.44,56.93,0,28,4.7,0
+SIM-00116,Zomato,2025-04-20,Chennai,38,22,Biryani,21,Wallet,673.2,45.27,30,27,5.0,0
+SIM-00117,Swiggy,2025-09-17,Hyderabad,39,21,North Indian,20,UPI,100.0,4.72,25,32,4.5,0
+SIM-00118,Swiggy,2025-08-04,Mumbai,59,0,South Indian,8,UPI,276.46,13.92,25,19,2.5,0
+SIM-00119,Swiggy,2025-06-13,Chennai,57,19,Fast Food,22,UPI,420.83,19.89,20,37,3.0,0
+SIM-00120,Swiggy,2025-05-25,Kochi,29,9,South Indian,22,Card,257.16,35.24,0,17,4.5,0
+SIM-00121,Swiggy,2025-02-11,Bengaluru,42,28,South Indian,20,UPI,381.25,14.07,20,35,3.6,0
+SIM-00122,Zomato,2025-04-11,Bengaluru,59,17,Fast Food,20,UPI,401.09,32.01,40,24,3.8,0
+SIM-00123,Zomato,2025-07-20,Mumbai,49,4,Chinese,8,UPI,321.35,48.63,15,33,3.5,0
+SIM-00124,Swiggy,2025-11-20,Mumbai,56,31,Desserts,22,Card,429.67,48.56,30,39,4.4,0
+SIM-00125,Zomato,2025-11-13,Chennai,36,9,Biryani,18,UPI,514.22,67.57,0,57,4.1,0
+SIM-00126,Zomato,2025-03-10,Mumbai,30,9,North Indian,22,Wallet,384.56,21.23,30,26,4.5,0
+SIM-00127,Swiggy,2025-09-05,Bengaluru,39,32,Biryani,19,UPI,352.02,72.23,15,33,3.8,0
+SIM-00128,Zomato,2025-01-31,Hyderabad,53,27,Biryani,20,UPI,395.14,35.98,20,29,4.3,0
+SIM-00129,Zomato,2025-09-04,Bengaluru,57,30,Biryani,16,Wallet,418.88,26.44,20,28,3.3,0
+SIM-00130,Zomato,2025-05-05,Bengaluru,47,23,Desserts,13,Cash,158.95,31.62,0,30,4.1,0
+SIM-00131,Zomato,2025-06-14,Bengaluru,48,31,Desserts,22,UPI,489.23,70.53,20,43,2.2,0
+SIM-00132,Zomato,2025-09-19,Chennai,40,4,Desserts,20,Cash,352.35,47.59,20,32,3.2,0
+SIM-00133,Swiggy,2025-06-05,Bengaluru,31,20,Desserts,20,UPI,609.23,118.85,25,54,3.6,1
+SIM-00134,Zomato,2025-10-22,Bengaluru,36,10,North Indian,23,UPI,508.66,6.55,40,40,5.0,0
+SIM-00135,Zomato,2025-07-14,Bengaluru,39,13,Healthy,23,Cash,595.51,109.75,25,27,3.0,0
+SIM-00136,Swiggy,2025-12-31,Kochi,53,8,Fast Food,22,Cash,268.35,40.02,40,31,3.4,0
+SIM-00137,Zomato,2025-08-21,Mumbai,41,7,Biryani,14,UPI,364.29,28.85,25,29,4.3,0
+SIM-00138,Swiggy,2025-04-19,Bengaluru,52,15,Chinese,21,Card,233.63,13.18,0,41,5.0,0
+SIM-00139,Swiggy,2025-10-10,Kochi,19,32,North Indian,22,UPI,314.22,7.25,15,19,4.3,0
+SIM-00140,Swiggy,2025-05-29,Chennai,50,22,Fast Food,19,UPI,607.82,125.84,20,22,4.7,0
+SIM-00141,Zomato,2025-07-14,Mumbai,39,12,Fast Food,11,Wallet,643.12,20.08,20,31,4.0,1
+SIM-00142,Swiggy,2025-02-19,Bengaluru,60,15,Chinese,22,Card,247.78,14.14,40,40,3.5,0
+SIM-00143,Swiggy,2025-02-13,Mumbai,38,18,Chinese,20,Card,351.26,53.41,30,45,3.9,0
+SIM-00144,Swiggy,2025-07-29,Hyderabad,38,8,South Indian,20,Card,408.57,63.83,25,46,3.4,0
+SIM-00145,Zomato,2025-03-10,Hyderabad,23,18,Fast Food,23,Card,507.84,17.96,25,41,4.3,0
+SIM-00146,Zomato,2025-12-31,Bengaluru,52,24,Chinese,21,UPI,156.03,27.95,20,35,2.8,0
+SIM-00147,Swiggy,2025-11-09,Kochi,48,8,Healthy,19,Wallet,179.55,20.16,25,41,4.4,0
+SIM-00148,Swiggy,2025-09-13,Bengaluru,55,20,South Indian,19,Card,493.44,92.11,0,24,4.2,0
+SIM-00149,Zomato,2025-09-26,Mumbai,21,24,Chinese,19,Card,127.64,2.45,0,19,4.1,0
+SIM-00150,Swiggy,2025-08-06,Hyderabad,27,18,South Indian,11,UPI,352.98,3.33,20,38,2.7,0
+SIM-00151,Zomato,2025-01-23,Hyderabad,55,10,Fast Food,22,UPI,444.31,62.26,0,27,3.6,0
+SIM-00152,Swiggy,2025-05-24,Mumbai,19,19,Fast Food,22,UPI,482.35,15.92,30,33,5.0,0
+SIM-00153,Zomato,2025-06-30,Bengaluru,39,27,Desserts,17,UPI,398.74,46.05,0,37,3.7,0
+SIM-00154,Swiggy,2025-12-01,Bengaluru,35,7,Healthy,18,UPI,365.14,1.13,0,36,4.0,0
+SIM-00155,Swiggy,2025-03-22,Mumbai,58,20,South Indian,22,Card,546.69,93.8,40,42,3.2,0
+SIM-00156,Zomato,2025-07-01,Chennai,54,23,Desserts,8,Cash,462.78,91.58,40,43,3.8,0
+SIM-00157,Swiggy,2025-05-06,Bengaluru,56,11,North Indian,20,UPI,322.95,59.6,25,36,2.9,0
+SIM-00158,Zomato,2025-02-19,Bengaluru,30,13,South Indian,20,UPI,425.66,89.75,25,32,4.3,0
+SIM-00159,Zomato,2025-02-07,Mumbai,43,31,Fast Food,21,Card,477.48,94.87,30,37,4.0,0
+SIM-00160,Zomato,2025-05-14,Kochi,48,12,North Indian,13,UPI,677.74,66.2,0,31,4.4,0
+SIM-00161,Zomato,2025-01-31,Kochi,59,20,Fast Food,21,Wallet,537.95,47.14,20,34,3.6,0
+SIM-00162,Zomato,2025-01-25,Hyderabad,18,5,Desserts,19,UPI,602.18,118.73,0,60,3.6,0
+SIM-00163,Swiggy,2025-05-09,Kochi,60,32,Biryani,21,UPI,328.41,66.97,20,36,4.1,0
+SIM-00164,Swiggy,2025-03-15,Kochi,33,20,Fast Food,9,UPI,341.37,73.06,40,38,3.7,1
+SIM-00165,Swiggy,2025-07-22,Mumbai,23,26,Fast Food,20,Wallet,384.69,65.02,30,28,4.0,0
+SIM-00166,Zomato,2025-01-07,Chennai,44,21,Chinese,20,UPI,398.46,17.71,40,45,5.0,0
+SIM-00167,Swiggy,2025-04-21,Hyderabad,51,12,North Indian,15,Card,268.8,55.88,30,41,3.2,0
+SIM-00168,Swiggy,2025-06-15,Chennai,23,11,North Indian,12,UPI,609.89,127.08,25,41,4.5,0
+SIM-00169,Swiggy,2025-12-18,Kochi,19,24,Desserts,14,UPI,552.5,80.97,30,36,3.0,0
+SIM-00170,Swiggy,2025-08-20,Kochi,56,30,Healthy,18,Cash,374.15,70.57,25,43,4.2,0
+SIM-00171,Swiggy,2025-11-18,Hyderabad,58,4,North Indian,11,UPI,516.26,63.74,25,45,4.3,0
+SIM-00172,Swiggy,2025-05-06,Kochi,24,29,Fast Food,23,UPI,453.43,94.18,20,37,3.5,0
+SIM-00173,Zomato,2025-06-14,Chennai,56,29,Biryani,19,UPI,527.97,10.91,25,35,3.0,0
+SIM-00174,Zomato,2025-06-03,Bengaluru,57,3,Biryani,22,Cash,218.35,41.5,15,44,2.5,0
+SIM-00175,Zomato,2025-11-20,Bengaluru,60,3,Fast Food,23,UPI,398.15,4.86,25,28,3.8,0
+SIM-00176,Swiggy,2025-12-17,Mumbai,27,24,Fast Food,10,UPI,411.29,30.68,0,28,4.5,1
+SIM-00177,Zomato,2025-12-18,Hyderabad,42,29,Desserts,21,Wallet,513.55,15.29,25,36,3.1,0
+SIM-00178,Swiggy,2025-10-02,Hyderabad,60,13,Biryani,22,Card,325.73,34.34,15,18,4.3,0
+SIM-00179,Zomato,2025-07-03,Bengaluru,56,22,North Indian,21,Cash,100.0,5.11,20,43,2.8,0
+SIM-00180,Zomato,2025-07-17,Bengaluru,44,34,Healthy,19,Cash,257.75,53.99,25,27,4.0,0
+SIM-00181,Zomato,2025-12-24,Hyderabad,26,11,North Indian,19,Card,410.84,50.55,0,32,3.5,0
+SIM-00182,Swiggy,2025-04-14,Kochi,21,7,Biryani,9,UPI,429.58,84.84,40,32,4.1,0
+SIM-00183,Swiggy,2025-05-07,Bengaluru,29,34,North Indian,20,UPI,672.56,41.14,20,34,3.9,0
+SIM-00184,Zomato,2025-11-24,Hyderabad,20,9,South Indian,23,Card,507.41,2.9,20,33,3.4,0
+SIM-00185,Swiggy,2025-05-22,Hyderabad,26,16,North Indian,23,Card,432.23,73.76,0,33,3.8,0
+SIM-00186,Swiggy,2025-03-27,Kochi,21,15,Fast Food,9,Wallet,415.14,64.15,30,33,3.6,0
+SIM-00187,Swiggy,2025-07-24,Hyderabad,50,18,Chinese,21,Card,585.63,70.28,25,30,3.3,0
+SIM-00188,Swiggy,2025-04-29,Chennai,43,9,South Indian,17,UPI,331.48,59.46,20,27,4.9,0
+SIM-00189,Swiggy,2025-11-22,Bengaluru,40,23,Fast Food,23,UPI,398.96,73.74,15,44,3.6,0
+SIM-00190,Swiggy,2025-11-28,Hyderabad,52,24,Chinese,9,Card,256.61,33.19,30,15,2.8,0
+SIM-00191,Zomato,2025-04-22,Mumbai,35,7,Biryani,23,UPI,632.84,134.48,40,34,3.8,0
+SIM-00192,Zomato,2025-07-13,Chennai,35,16,Biryani,22,Cash,478.87,75.82,20,32,4.8,0
+SIM-00193,Zomato,2025-12-26,Bengaluru,26,2,Desserts,11,Card,313.87,46.74,0,40,3.3,0
+SIM-00194,Swiggy,2025-09-28,Bengaluru,37,7,North Indian,9,UPI,402.83,32.03,0,21,5.0,0
+SIM-00195,Zomato,2025-03-20,Chennai,25,34,South Indian,22,Card,496.45,0.25,0,32,3.6,0
+SIM-00196,Swiggy,2025-08-04,Kochi,43,17,Biryani,13,Card,382.39,20.27,30,33,4.5,0
+SIM-00197,Swiggy,2025-08-15,Chennai,60,21,North Indian,20,Wallet,339.83,57.11,40,44,4.5,0
+SIM-00198,Swiggy,2025-08-27,Kochi,40,31,Chinese,23,UPI,321.86,50.27,40,37,4.1,0
+SIM-00199,Swiggy,2025-01-10,Kochi,30,24,Healthy,20,Card,470.84,34.29,30,23,3.3,0
+SIM-00200,Zomato,2025-04-20,Chennai,47,27,Healthy,19,UPI,366.29,50.41,0,32,3.6,0
+SIM-00201,Swiggy,2025-11-08,Hyderabad,53,24,Chinese,19,Card,351.94,15.12,40,42,4.6,0
+SIM-00202,Zomato,2025-03-30,Mumbai,38,17,Desserts,10,UPI,219.59,12.74,20,25,3.7,0
+SIM-00203,Swiggy,2025-04-20,Kochi,28,22,Fast Food,23,Cash,431.65,89.97,20,33,4.8,0
+SIM-00204,Zomato,2025-04-28,Bengaluru,48,10,Biryani,18,Wallet,392.82,35.71,30,36,3.5,0
+SIM-00205,Swiggy,2025-03-06,Chennai,26,31,North Indian,14,Card,371.75,20.04,0,31,4.3,0
+SIM-00206,Swiggy,2025-02-26,Chennai,60,6,North Indian,17,Card,449.82,48.2,30,58,2.9,0
+SIM-00207,Zomato,2025-05-07,Mumbai,31,30,Fast Food,23,UPI,532.2,45.31,40,32,3.8,0
+SIM-00208,Zomato,2025-11-16,Hyderabad,33,30,South Indian,11,Card,525.23,84.3,30,40,3.2,0
+SIM-00209,Swiggy,2025-01-01,Chennai,49,4,Desserts,22,UPI,502.91,106.45,30,27,4.3,0
+SIM-00210,Zomato,2025-04-14,Kochi,18,24,Chinese,21,Card,383.9,49.98,20,41,3.9,0
+SIM-00211,Swiggy,2025-01-23,Kochi,26,34,Biryani,22,UPI,334.95,43.56,0,42,4.1,0
+SIM-00212,Zomato,2025-07-24,Kochi,23,20,Biryani,23,Card,263.41,21.14,30,31,3.9,0
+SIM-00213,Zomato,2025-04-02,Hyderabad,34,11,Fast Food,22,UPI,331.03,41.12,25,36,3.2,0
+SIM-00214,Swiggy,2025-10-17,Bengaluru,41,30,Biryani,23,Card,422.95,29.71,40,26,4.3,0
+SIM-00215,Zomato,2025-08-02,Bengaluru,25,17,South Indian,12,Card,302.06,0.07,0,26,3.5,0
+SIM-00216,Swiggy,2025-10-14,Hyderabad,32,4,Fast Food,22,UPI,434.41,82.77,20,43,4.5,0
+SIM-00217,Swiggy,2025-08-20,Mumbai,51,8,South Indian,20,UPI,275.18,26.0,20,29,4.1,0
+SIM-00218,Swiggy,2025-06-10,Chennai,58,23,Biryani,20,Cash,170.85,18.5,30,12,4.0,0
+SIM-00219,Swiggy,2025-11-11,Mumbai,18,15,Biryani,23,Card,542.91,9.97,30,50,4.1,0
+SIM-00220,Zomato,2025-06-23,Hyderabad,44,7,Biryani,23,UPI,348.84,64.24,40,29,4.2,0
+SIM-00221,Swiggy,2025-12-13,Hyderabad,19,27,Biryani,21,UPI,294.44,11.03,20,32,3.1,0
+SIM-00222,Swiggy,2025-12-30,Mumbai,40,4,Healthy,20,UPI,255.92,23.12,25,49,3.1,0
+SIM-00223,Zomato,2025-08-03,Kochi,55,7,South Indian,20,Card,483.46,89.37,0,35,4.5,0
+SIM-00224,Swiggy,2025-09-04,Hyderabad,52,16,Healthy,19,Card,626.24,63.07,15,33,4.3,0
+SIM-00225,Zomato,2025-04-04,Mumbai,28,1,Fast Food,18,UPI,359.54,73.65,20,25,3.1,0
+SIM-00226,Swiggy,2025-10-25,Mumbai,29,13,Chinese,19,Card,387.67,17.85,25,19,4.4,0
+SIM-00227,Zomato,2025-09-03,Chennai,51,31,Fast Food,10,Card,580.74,91.38,25,35,3.4,0
+SIM-00228,Zomato,2025-11-26,Hyderabad,53,32,Chinese,10,Cash,148.43,31.94,20,39,3.2,1
+SIM-00229,Zomato,2025-04-08,Mumbai,30,30,South Indian,22,UPI,715.03,86.46,25,39,3.1,0
+SIM-00230,Swiggy,2025-10-15,Mumbai,18,11,South Indian,19,UPI,786.62,119.79,30,30,4.8,0
+SIM-00231,Swiggy,2025-06-21,Mumbai,37,2,North Indian,23,UPI,100.0,8.65,15,34,2.9,0
+SIM-00232,Zomato,2025-03-09,Mumbai,44,28,Fast Food,21,UPI,405.37,67.01,20,19,3.7,0
+SIM-00233,Swiggy,2025-03-04,Bengaluru,37,13,Biryani,9,UPI,312.16,62.42,30,38,3.9,0
+SIM-00234,Zomato,2025-07-25,Hyderabad,58,26,Desserts,13,UPI,380.28,58.82,30,37,4.8,0
+SIM-00235,Swiggy,2025-04-27,Chennai,52,4,Fast Food,14,UPI,357.24,73.56,30,52,4.2,0
+SIM-00236,Zomato,2025-02-07,Mumbai,51,23,Chinese,23,Card,541.76,70.16,15,36,3.3,0
+SIM-00237,Zomato,2025-06-05,Mumbai,18,20,Fast Food,15,UPI,403.11,51.18,25,28,5.0,0
+SIM-00238,Swiggy,2025-08-27,Mumbai,54,32,South Indian,20,Card,283.36,18.99,40,34,3.3,0
+SIM-00239,Swiggy,2025-04-27,Chennai,50,3,Biryani,23,UPI,394.17,61.54,20,31,4.4,0
+SIM-00240,Zomato,2025-12-15,Chennai,35,14,South Indian,23,Card,497.22,96.48,20,40,4.1,0
+SIM-00241,Swiggy,2025-10-12,Kochi,43,34,Desserts,15,UPI,242.44,34.47,40,34,3.6,0
+SIM-00242,Zomato,2025-07-07,Hyderabad,53,13,Biryani,9,Cash,173.06,8.87,0,25,4.7,0
+SIM-00243,Swiggy,2025-12-08,Chennai,56,23,Fast Food,13,Cash,718.91,86.06,30,19,3.9,0
+SIM-00244,Zomato,2025-06-08,Chennai,41,5,Biryani,10,UPI,323.64,53.82,30,38,4.3,0
+SIM-00245,Zomato,2025-02-20,Hyderabad,19,25,South Indian,14,Card,399.4,82.54,0,48,2.6,0
+SIM-00246,Swiggy,2025-01-14,Mumbai,44,9,Biryani,20,UPI,360.33,12.41,30,35,4.0,0
+SIM-00247,Zomato,2025-12-09,Kochi,47,20,Biryani,23,Card,502.21,14.09,25,43,3.5,0
+SIM-00248,Swiggy,2025-12-17,Chennai,20,30,Biryani,20,UPI,685.92,62.31,30,43,4.5,0
+SIM-00249,Zomato,2025-09-27,Hyderabad,53,23,Desserts,21,UPI,506.99,14.01,40,38,3.8,1
+SIM-00250,Swiggy,2025-02-07,Mumbai,26,16,Biryani,14,UPI,192.25,41.47,40,27,5.0,0
+SIM-00251,Swiggy,2025-04-18,Hyderabad,56,6,Healthy,22,Cash,212.38,19.83,0,36,4.1,0
+SIM-00252,Swiggy,2025-01-15,Hyderabad,41,11,Chinese,21,UPI,360.16,42.28,30,45,3.7,0
+SIM-00253,Swiggy,2025-01-19,Mumbai,31,29,Biryani,22,Card,379.77,18.97,40,39,4.3,0
+SIM-00254,Swiggy,2025-03-31,Mumbai,20,7,Biryani,23,UPI,161.71,15.98,25,41,4.3,0
+SIM-00255,Zomato,2025-07-28,Hyderabad,18,22,Fast Food,18,UPI,542.9,117.61,25,32,4.5,0
+SIM-00256,Swiggy,2025-01-24,Bengaluru,49,16,Healthy,10,UPI,257.05,27.64,0,32,2.7,0
+SIM-00257,Zomato,2025-12-26,Chennai,34,11,Chinese,15,Wallet,644.0,1.25,30,35,3.2,0
+SIM-00258,Swiggy,2025-06-16,Hyderabad,54,25,Fast Food,19,Cash,693.09,36.98,0,34,5.0,0
+SIM-00259,Swiggy,2025-04-07,Kochi,27,12,North Indian,23,UPI,382.76,82.39,20,45,3.0,1
+SIM-00260,Zomato,2025-07-08,Hyderabad,57,10,South Indian,19,Cash,485.85,105.72,40,15,4.8,0
+SIM-00261,Zomato,2025-10-16,Chennai,58,18,Biryani,22,UPI,235.21,10.89,40,36,4.3,0
+SIM-00262,Swiggy,2025-04-25,Mumbai,22,26,Chinese,20,UPI,513.55,69.51,40,33,3.7,0
+SIM-00263,Swiggy,2025-01-18,Bengaluru,45,30,Chinese,14,Card,345.27,5.84,25,22,2.9,0
+SIM-00264,Zomato,2025-01-19,Mumbai,58,22,South Indian,18,UPI,256.91,32.64,0,42,3.4,0
+SIM-00265,Zomato,2025-11-07,Chennai,31,23,Fast Food,21,UPI,376.6,10.43,25,29,5.0,0
+SIM-00266,Zomato,2025-02-10,Chennai,20,27,Biryani,21,Card,350.14,63.06,0,33,3.6,0
+SIM-00267,Swiggy,2025-08-20,Hyderabad,55,9,Biryani,19,UPI,371.23,76.74,40,51,3.3,0
+SIM-00268,Swiggy,2025-05-21,Chennai,38,8,North Indian,15,Cash,562.45,21.41,25,43,3.2,0
+SIM-00269,Zomato,2025-10-11,Mumbai,19,16,Fast Food,21,Card,302.2,30.76,20,41,4.6,0
+SIM-00270,Zomato,2025-01-23,Kochi,54,22,Fast Food,13,Cash,680.25,15.27,0,39,3.6,0
+SIM-00271,Swiggy,2025-11-24,Hyderabad,47,22,Fast Food,23,Card,221.24,16.51,20,33,3.8,0
+SIM-00272,Swiggy,2025-09-12,Mumbai,21,5,Fast Food,14,Cash,662.31,9.49,40,52,4.7,0
+SIM-00273,Swiggy,2025-06-13,Bengaluru,29,27,Chinese,11,UPI,267.52,15.57,30,41,4.2,0
+SIM-00274,Zomato,2025-03-17,Bengaluru,18,12,Fast Food,20,Card,419.85,91.46,0,29,3.6,0
+SIM-00275,Swiggy,2025-12-23,Chennai,59,30,Fast Food,20,UPI,346.47,3.4,0,21,3.4,0
+SIM-00276,Swiggy,2025-04-21,Hyderabad,19,25,Fast Food,20,Wallet,368.44,69.63,20,39,4.6,0
+SIM-00277,Swiggy,2025-06-29,Mumbai,52,34,Fast Food,19,UPI,540.2,9.2,0,33,4.2,0
+SIM-00278,Zomato,2025-05-24,Hyderabad,39,22,Biryani,23,Card,644.97,75.06,40,23,3.2,0
+SIM-00279,Swiggy,2025-03-26,Hyderabad,43,18,Biryani,20,Cash,598.58,59.54,25,38,2.6,0
+SIM-00280,Swiggy,2025-06-02,Chennai,52,6,Chinese,20,UPI,359.27,73.63,0,32,3.5,0
+SIM-00281,Swiggy,2025-02-25,Hyderabad,56,13,Biryani,19,Cash,447.64,19.6,30,39,3.0,0
+SIM-00282,Swiggy,2025-01-01,Bengaluru,23,30,Biryani,10,UPI,302.69,11.97,20,38,2.5,0
+SIM-00283,Zomato,2025-04-16,Chennai,18,13,North Indian,21,UPI,271.27,44.68,15,31,3.5,1
+SIM-00284,Swiggy,2025-02-10,Kochi,23,1,Fast Food,15,Card,248.05,39.6,25,40,3.2,0
+SIM-00285,Swiggy,2025-06-01,Kochi,47,8,South Indian,21,UPI,354.36,54.51,0,30,3.9,0
+SIM-00286,Zomato,2025-11-11,Mumbai,42,20,Biryani,9,UPI,457.44,2.63,25,32,5.0,0
+SIM-00287,Swiggy,2025-03-01,Mumbai,21,22,South Indian,23,UPI,133.23,7.62,30,29,4.0,0
+SIM-00288,Zomato,2025-01-01,Chennai,28,34,Desserts,20,UPI,413.05,76.32,40,46,3.7,0
+SIM-00289,Zomato,2025-02-10,Kochi,41,32,South Indian,23,Cash,647.4,85.58,20,33,4.5,0
+SIM-00290,Swiggy,2025-07-05,Kochi,49,18,Fast Food,20,Cash,588.29,77.94,25,46,3.6,0
+SIM-00291,Zomato,2025-04-11,Kochi,32,19,Healthy,9,Card,332.22,21.63,15,52,4.1,0
+SIM-00292,Swiggy,2025-06-28,Hyderabad,58,28,Chinese,22,UPI,210.47,12.05,25,27,4.4,0
+SIM-00293,Zomato,2025-01-11,Bengaluru,60,1,Biryani,21,Card,488.97,101.82,15,12,4.3,0
+SIM-00294,Swiggy,2025-05-02,Bengaluru,50,20,Healthy,22,Cash,100.0,16.01,25,43,5.0,0
+SIM-00295,Zomato,2025-05-30,Mumbai,37,16,Biryani,19,Cash,586.52,16.37,0,33,4.8,0
+SIM-00296,Zomato,2025-06-07,Mumbai,55,27,South Indian,21,UPI,387.96,80.03,40,28,3.5,0
+SIM-00297,Zomato,2025-07-21,Hyderabad,49,28,Biryani,22,UPI,694.7,89.01,40,31,4.4,0
+SIM-00298,Swiggy,2025-10-12,Bengaluru,40,22,North Indian,21,Wallet,160.96,11.8,20,30,3.7,0
+SIM-00299,Swiggy,2025-06-20,Chennai,37,23,Chinese,18,Cash,557.72,48.73,30,46,4.1,0
+SIM-00300,Swiggy,2025-11-04,Bengaluru,53,24,Biryani,21,UPI,404.92,64.62,0,35,2.9,0
+SIM-00301,Swiggy,2025-07-13,Mumbai,41,20,Desserts,21,Cash,370.34,30.66,30,46,3.1,0
+SIM-00302,Zomato,2025-04-06,Kochi,25,7,Fast Food,23,UPI,214.52,27.31,20,40,4.0,0
+SIM-00303,Swiggy,2025-03-25,Hyderabad,60,9,Chinese,19,UPI,509.36,79.62,0,31,4.8,0
+SIM-00304,Zomato,2025-04-28,Chennai,20,25,Biryani,19,Cash,521.42,22.41,30,32,4.5,0
+SIM-00305,Zomato,2025-08-07,Hyderabad,47,21,Desserts,22,Card,687.77,142.87,25,41,4.4,0
+SIM-00306,Swiggy,2025-03-30,Chennai,46,8,Fast Food,20,UPI,571.21,44.76,25,41,4.0,0
+SIM-00307,Swiggy,2025-11-30,Kochi,43,30,Biryani,22,Wallet,330.92,30.53,25,43,3.9,0
+SIM-00308,Zomato,2025-06-25,Hyderabad,20,34,South Indian,20,Cash,269.42,41.4,0,34,3.9,0
+SIM-00309,Swiggy,2025-11-12,Hyderabad,39,21,South Indian,15,UPI,214.73,28.76,0,36,4.3,0
+SIM-00310,Swiggy,2025-09-07,Chennai,56,7,Desserts,22,Card,640.98,62.06,25,39,4.5,0
+SIM-00311,Zomato,2025-05-02,Bengaluru,28,32,Healthy,12,Cash,303.27,43.35,25,33,4.2,0
+SIM-00312,Zomato,2025-03-25,Bengaluru,47,8,South Indian,14,Card,642.03,127.52,0,26,4.1,0
+SIM-00313,Swiggy,2025-09-29,Chennai,54,15,South Indian,21,Wallet,498.76,87.81,20,27,5.0,0
+SIM-00314,Swiggy,2025-05-01,Bengaluru,58,30,North Indian,22,Card,469.49,85.14,25,32,4.2,0
+SIM-00315,Swiggy,2025-04-01,Bengaluru,40,18,Biryani,23,UPI,373.97,21.26,25,40,3.8,0
+SIM-00316,Zomato,2025-12-06,Bengaluru,31,8,South Indian,16,UPI,519.1,47.9,30,47,4.1,0
+SIM-00317,Zomato,2025-06-26,Kochi,48,2,Fast Food,11,Cash,417.68,50.89,20,24,4.1,0
+SIM-00318,Zomato,2025-01-18,Mumbai,38,12,Healthy,23,Wallet,364.62,3.54,25,31,3.7,0
+SIM-00319,Zomato,2025-06-30,Bengaluru,44,23,North Indian,13,UPI,524.4,88.81,25,33,4.4,0
+SIM-00320,Zomato,2025-06-18,Kochi,49,25,Fast Food,14,UPI,398.4,28.35,20,43,3.8,0
+SIM-00321,Swiggy,2025-11-12,Kochi,48,7,Fast Food,17,Cash,300.25,18.67,0,29,5.0,0
+SIM-00322,Swiggy,2025-09-17,Mumbai,28,5,Biryani,20,UPI,509.97,29.09,0,30,4.7,0
+SIM-00323,Zomato,2025-03-11,Chennai,50,24,Chinese,23,UPI,410.4,25.59,30,23,3.8,0
+SIM-00324,Zomato,2025-02-24,Bengaluru,41,5,Chinese,22,Cash,493.34,36.69,15,40,4.3,0
+SIM-00325,Zomato,2025-08-09,Chennai,58,2,South Indian,21,Cash,351.92,46.83,25,35,4.0,0
+SIM-00326,Swiggy,2025-01-18,Kochi,46,17,Biryani,13,Cash,238.63,30.64,25,28,5.0,0
+SIM-00327,Swiggy,2025-04-27,Bengaluru,56,19,Biryani,18,Card,680.26,38.27,20,32,3.9,0
+SIM-00328,Swiggy,2025-02-20,Bengaluru,60,8,North Indian,20,UPI,651.99,29.61,30,44,3.9,0
+SIM-00329,Swiggy,2025-01-08,Mumbai,60,7,Chinese,12,Wallet,552.57,100.46,30,25,4.1,0
+SIM-00330,Zomato,2025-12-02,Kochi,50,8,Biryani,17,UPI,361.83,7.38,0,28,4.2,0
+SIM-00331,Zomato,2025-02-02,Chennai,43,11,North Indian,18,UPI,374.95,42.3,30,47,3.2,0
+SIM-00332,Swiggy,2025-01-04,Hyderabad,23,0,South Indian,12,Cash,627.35,71.85,25,35,4.2,0
+SIM-00333,Swiggy,2025-12-07,Mumbai,34,0,Fast Food,20,Card,366.93,46.35,20,40,4.1,0
+SIM-00334,Zomato,2025-03-10,Chennai,38,12,Chinese,21,Cash,325.12,63.35,30,40,4.6,0
+SIM-00335,Swiggy,2025-10-26,Bengaluru,51,0,South Indian,10,UPI,700.84,96.2,30,34,4.2,0
+SIM-00336,Zomato,2025-01-12,Bengaluru,43,11,Fast Food,20,Wallet,412.85,88.43,20,33,3.9,0
+SIM-00337,Zomato,2025-02-26,Bengaluru,36,20,South Indian,22,Card,685.26,131.36,40,43,4.3,1
+SIM-00338,Swiggy,2025-02-10,Hyderabad,24,1,Fast Food,22,Card,210.24,9.93,25,44,3.3,0
+SIM-00339,Swiggy,2025-09-15,Bengaluru,48,21,Desserts,22,Wallet,497.73,26.41,25,44,4.5,0
+SIM-00340,Zomato,2025-08-15,Hyderabad,36,21,Fast Food,19,UPI,730.66,55.42,0,25,4.9,0
+SIM-00341,Zomato,2025-06-23,Hyderabad,19,20,North Indian,22,Card,424.46,36.56,15,48,4.6,0
+SIM-00342,Swiggy,2025-03-30,Mumbai,30,21,Biryani,15,Card,380.4,46.28,20,31,4.4,0
+SIM-00343,Zomato,2025-02-02,Bengaluru,55,28,South Indian,18,Cash,244.84,12.52,25,29,3.9,0
+SIM-00344,Zomato,2025-07-27,Mumbai,23,2,Biryani,13,Cash,582.35,28.49,25,34,4.3,0
+SIM-00345,Zomato,2025-03-26,Chennai,35,5,Chinese,20,Card,304.48,25.55,30,43,4.0,0
+SIM-00346,Swiggy,2025-08-04,Hyderabad,40,11,Biryani,19,UPI,405.78,59.99,15,39,3.4,0
+SIM-00347,Zomato,2025-09-08,Hyderabad,21,24,South Indian,15,UPI,234.82,35.55,30,34,5.0,0
+SIM-00348,Zomato,2025-11-07,Mumbai,25,30,South Indian,22,Wallet,653.53,140.34,30,44,4.2,0
+SIM-00349,Swiggy,2025-06-30,Chennai,58,32,Fast Food,18,Wallet,593.23,26.42,30,35,3.2,0
+SIM-00350,Swiggy,2025-01-02,Hyderabad,43,20,North Indian,17,Wallet,415.26,35.89,30,29,5.0,0
+SIM-00351,Zomato,2025-04-13,Bengaluru,27,14,South Indian,12,UPI,246.88,52.4,40,30,4.3,0
+SIM-00352,Swiggy,2025-11-08,Chennai,25,14,Biryani,19,UPI,650.39,98.73,0,38,3.1,0
+SIM-00353,Swiggy,2025-07-14,Chennai,36,2,Biryani,17,Cash,365.11,47.57,30,33,3.7,0
+SIM-00354,Swiggy,2025-08-14,Hyderabad,49,16,North Indian,19,Cash,254.22,30.18,40,22,5.0,0
+SIM-00355,Zomato,2025-06-17,Hyderabad,49,17,Biryani,15,UPI,155.68,2.59,25,44,5.0,0
+SIM-00356,Zomato,2025-03-01,Kochi,26,7,Biryani,22,Card,323.11,63.5,15,32,4.9,0
+SIM-00357,Swiggy,2025-11-24,Mumbai,49,26,Biryani,23,UPI,201.8,27.77,40,48,4.7,0
+SIM-00358,Zomato,2025-10-10,Hyderabad,56,28,Desserts,20,UPI,326.58,41.07,0,23,5.0,0
+SIM-00359,Swiggy,2025-12-30,Kochi,27,10,Desserts,21,UPI,531.66,63.1,20,32,4.6,0
+SIM-00360,Zomato,2025-11-09,Mumbai,19,31,Fast Food,22,UPI,363.69,31.36,0,30,4.4,0
+SIM-00361,Zomato,2025-04-17,Hyderabad,59,3,Desserts,23,UPI,473.35,26.52,25,27,4.6,0
+SIM-00362,Zomato,2025-04-03,Kochi,40,31,Biryani,21,Wallet,311.5,51.76,20,32,4.7,0
+SIM-00363,Swiggy,2025-04-01,Chennai,51,26,North Indian,23,Cash,429.78,48.18,25,50,3.3,0
+SIM-00364,Zomato,2025-12-02,Mumbai,31,7,Chinese,23,Wallet,708.14,5.29,40,37,4.3,1
+SIM-00365,Swiggy,2025-07-23,Bengaluru,30,22,North Indian,22,UPI,367.73,32.29,25,27,5.0,1
+SIM-00366,Zomato,2025-06-15,Mumbai,27,10,Healthy,20,UPI,477.66,97.58,25,20,4.1,0
+SIM-00367,Swiggy,2025-12-20,Chennai,27,27,Fast Food,10,UPI,185.17,15.23,40,19,4.0,0
+SIM-00368,Swiggy,2025-08-09,Bengaluru,38,5,Desserts,8,Card,648.02,58.91,30,29,4.5,0
+SIM-00369,Swiggy,2025-11-28,Bengaluru,22,8,Biryani,20,UPI,348.42,47.83,15,28,3.8,1
+SIM-00370,Zomato,2025-12-26,Chennai,54,10,Healthy,20,Cash,577.58,101.87,0,34,3.3,0
+SIM-00371,Swiggy,2025-01-29,Hyderabad,39,6,South Indian,19,Cash,401.52,59.05,25,14,4.9,0
+SIM-00372,Zomato,2025-05-12,Mumbai,57,11,Biryani,20,Cash,511.74,95.7,30,35,3.5,0
+SIM-00373,Swiggy,2025-09-25,Kochi,39,21,Biryani,20,UPI,520.65,13.05,25,43,3.8,1
+SIM-00374,Swiggy,2025-10-24,Mumbai,31,22,North Indian,22,Card,352.13,71.63,15,49,3.4,0
+SIM-00375,Zomato,2025-02-24,Chennai,40,19,Biryani,11,UPI,583.79,116.09,30,19,5.0,0
+SIM-00376,Swiggy,2025-04-27,Kochi,24,6,Chinese,15,UPI,306.15,34.97,30,27,4.8,0
+SIM-00377,Zomato,2025-07-20,Mumbai,53,7,Desserts,22,Card,536.69,73.76,25,28,4.0,0
+SIM-00378,Zomato,2025-10-19,Bengaluru,48,32,Fast Food,22,Card,361.47,16.92,40,37,3.0,0
+SIM-00379,Swiggy,2025-02-11,Hyderabad,24,8,South Indian,23,Card,472.43,46.56,30,23,4.0,0
+SIM-00380,Swiggy,2025-08-08,Hyderabad,43,3,North Indian,22,UPI,350.7,15.64,30,49,4.2,0
+SIM-00381,Swiggy,2025-04-19,Kochi,41,15,North Indian,23,Wallet,427.5,2.07,30,34,4.3,0
+SIM-00382,Zomato,2025-03-20,Bengaluru,26,0,North Indian,18,Wallet,258.8,55.85,30,35,3.9,0
+SIM-00383,Zomato,2025-07-08,Hyderabad,23,11,Desserts,19,UPI,457.13,26.06,25,50,3.9,0
+SIM-00384,Swiggy,2025-06-01,Bengaluru,50,29,Chinese,16,Cash,426.63,55.67,25,34,4.7,0
+SIM-00385,Swiggy,2025-08-21,Kochi,29,9,South Indian,21,UPI,338.98,22.39,30,38,3.8,0
+SIM-00386,Swiggy,2025-04-26,Kochi,40,24,Desserts,23,Card,411.75,33.57,25,27,4.5,1
+SIM-00387,Swiggy,2025-10-28,Mumbai,28,17,Desserts,18,Cash,440.1,38.51,25,22,3.6,0
+SIM-00388,Zomato,2025-01-29,Kochi,46,12,Fast Food,20,Cash,327.55,24.14,0,31,5.0,1
+SIM-00389,Zomato,2025-11-11,Kochi,20,23,Healthy,17,Cash,400.69,56.19,30,56,3.6,0
+SIM-00390,Swiggy,2025-01-11,Chennai,33,20,Chinese,13,UPI,269.17,56.9,25,40,3.9,0
+SIM-00391,Zomato,2025-09-26,Kochi,41,11,Biryani,14,Cash,771.86,72.79,20,38,4.2,0
+SIM-00392,Swiggy,2025-05-07,Hyderabad,36,7,North Indian,9,Card,578.87,123.95,20,25,3.9,0
+SIM-00393,Swiggy,2025-05-20,Chennai,44,32,Biryani,23,UPI,460.96,67.72,15,42,3.8,0
+SIM-00394,Zomato,2025-01-07,Hyderabad,25,5,Healthy,19,UPI,595.82,79.58,40,24,4.2,0
+SIM-00395,Zomato,2025-09-14,Chennai,36,33,Biryani,22,Cash,123.11,6.42,40,22,3.6,0
+SIM-00396,Zomato,2025-03-02,Hyderabad,50,16,Fast Food,21,Card,100.0,1.38,25,31,4.5,0
+SIM-00397,Swiggy,2025-08-29,Hyderabad,32,34,Desserts,14,UPI,360.11,67.49,20,52,2.7,0
+SIM-00398,Swiggy,2025-09-22,Chennai,24,12,Chinese,13,Wallet,213.22,26.92,30,51,4.9,0
+SIM-00399,Swiggy,2025-11-05,Kochi,54,19,Desserts,22,Card,384.51,35.06,25,30,4.7,0
+SIM-00400,Swiggy,2025-09-16,Bengaluru,51,21,Biryani,16,UPI,450.85,80.54,40,28,4.6,0
+SIM-00401,Zomato,2025-04-21,Kochi,47,11,Healthy,23,UPI,558.06,38.13,0,21,3.1,0
+SIM-00402,Zomato,2025-09-27,Kochi,52,7,Fast Food,12,Card,249.26,42.97,0,37,3.3,0
+SIM-00403,Swiggy,2025-10-29,Bengaluru,51,18,North Indian,21,Cash,479.94,34.63,25,35,4.7,0
+SIM-00404,Zomato,2025-04-26,Bengaluru,50,23,Fast Food,22,Card,422.16,85.53,15,43,5.0,1
+SIM-00405,Swiggy,2025-02-15,Kochi,39,9,North Indian,15,UPI,472.13,27.83,25,42,4.6,0
+SIM-00406,Zomato,2025-11-21,Bengaluru,18,26,South Indian,17,Card,342.03,10.35,30,34,4.9,0
+SIM-00407,Swiggy,2025-02-23,Chennai,43,22,Chinese,23,Card,627.47,96.37,0,39,4.1,0
+SIM-00408,Swiggy,2025-08-05,Kochi,29,5,Biryani,16,Cash,404.47,14.49,20,28,3.6,0
+SIM-00409,Zomato,2025-03-28,Bengaluru,51,32,South Indian,19,UPI,686.13,143.31,30,41,4.4,0
+SIM-00410,Swiggy,2025-02-15,Kochi,38,1,South Indian,19,Cash,301.44,43.47,30,29,3.5,0
+SIM-00411,Swiggy,2025-10-11,Kochi,56,22,North Indian,16,UPI,531.42,26.99,25,38,3.0,0
+SIM-00412,Swiggy,2025-02-22,Kochi,43,15,Biryani,22,UPI,411.05,18.88,15,37,3.0,0
+SIM-00413,Swiggy,2025-09-02,Chennai,41,22,Desserts,22,Card,370.84,75.37,25,35,4.4,0
+SIM-00414,Swiggy,2025-09-10,Hyderabad,57,27,North Indian,19,Card,514.85,68.85,20,41,3.8,0
+SIM-00415,Swiggy,2025-01-22,Hyderabad,38,24,North Indian,22,Card,375.12,73.76,30,20,4.3,0
+SIM-00416,Zomato,2025-03-05,Hyderabad,34,22,Fast Food,15,Cash,100.0,2.42,25,26,4.2,0
+SIM-00417,Zomato,2025-10-17,Hyderabad,33,29,South Indian,8,UPI,100.0,20.36,15,34,3.5,0
+SIM-00418,Swiggy,2025-07-05,Mumbai,55,24,Fast Food,20,UPI,610.86,69.89,30,21,3.8,0
+SIM-00419,Swiggy,2025-02-14,Bengaluru,50,28,Chinese,23,UPI,604.54,88.9,25,30,3.8,0
+SIM-00420,Zomato,2025-12-28,Hyderabad,25,14,Healthy,9,UPI,703.1,57.68,0,33,3.3,0
+SIM-00421,Zomato,2025-04-07,Mumbai,39,7,South Indian,14,Card,417.37,5.43,25,48,3.5,0
+SIM-00422,Zomato,2025-01-02,Chennai,33,8,Desserts,20,Cash,226.1,47.65,40,37,3.1,0
+SIM-00423,Zomato,2025-12-04,Mumbai,45,21,North Indian,22,Card,357.06,78.13,30,45,4.2,0
+SIM-00424,Zomato,2025-01-07,Kochi,20,18,Healthy,10,UPI,421.71,33.82,20,39,4.2,0
+SIM-00425,Swiggy,2025-07-21,Mumbai,48,2,Healthy,19,UPI,268.94,55.85,30,29,3.4,0
+SIM-00426,Swiggy,2025-12-29,Chennai,49,7,Biryani,22,UPI,667.29,24.62,20,35,3.6,0
+SIM-00427,Zomato,2025-07-30,Bengaluru,27,33,Fast Food,19,Card,755.93,25.72,25,43,5.0,0
+SIM-00428,Zomato,2025-08-02,Kochi,24,25,South Indian,14,UPI,491.74,7.91,25,47,3.2,0
+SIM-00429,Swiggy,2025-05-22,Hyderabad,44,26,Biryani,14,Card,418.37,36.01,15,33,4.5,0
+SIM-00430,Zomato,2025-02-16,Chennai,29,6,Biryani,19,Cash,225.75,2.6,20,21,4.3,0
+SIM-00431,Swiggy,2025-07-29,Bengaluru,58,2,South Indian,20,Card,651.97,56.61,40,19,4.9,0
+SIM-00432,Zomato,2025-11-24,Bengaluru,51,10,Fast Food,22,UPI,431.45,13.14,15,33,4.4,0
+SIM-00433,Zomato,2025-02-03,Mumbai,59,29,Fast Food,21,UPI,376.63,60.53,30,15,3.9,0
+SIM-00434,Swiggy,2025-11-18,Chennai,40,17,Biryani,21,Card,492.18,90.24,30,50,3.8,0
+SIM-00435,Swiggy,2025-06-01,Kochi,58,27,Desserts,23,Card,332.14,50.26,25,39,3.9,0
+SIM-00436,Swiggy,2025-07-15,Bengaluru,18,17,Desserts,19,UPI,442.03,19.5,0,28,4.1,0
+SIM-00437,Zomato,2025-03-02,Kochi,30,17,Desserts,19,Cash,203.63,34.35,15,26,3.3,0
+SIM-00438,Zomato,2025-08-15,Hyderabad,18,21,South Indian,23,UPI,583.06,32.0,0,45,4.6,0
+SIM-00439,Swiggy,2025-03-08,Mumbai,47,33,Chinese,16,UPI,404.34,67.56,25,24,4.9,0
+SIM-00440,Swiggy,2025-04-10,Mumbai,39,15,North Indian,22,UPI,593.82,74.13,40,25,3.5,0
+SIM-00441,Zomato,2025-09-21,Hyderabad,30,20,Biryani,22,UPI,389.83,31.45,40,29,4.0,0
+SIM-00442,Swiggy,2025-01-19,Hyderabad,31,32,Chinese,11,UPI,399.57,7.34,0,35,3.7,1
+SIM-00443,Swiggy,2025-06-13,Chennai,45,13,Chinese,20,UPI,238.15,43.36,15,40,3.0,0
+SIM-00444,Swiggy,2025-08-06,Hyderabad,25,29,South Indian,14,Card,533.96,110.38,0,45,2.6,0
+SIM-00445,Zomato,2025-02-18,Kochi,40,18,South Indian,14,UPI,288.62,42.28,40,45,3.4,0
+SIM-00446,Zomato,2025-04-18,Chennai,44,30,Fast Food,20,Cash,347.04,73.64,15,36,3.6,0
+SIM-00447,Swiggy,2025-05-06,Chennai,28,16,South Indian,17,Wallet,420.16,86.34,15,43,2.9,0
+SIM-00448,Zomato,2025-08-31,Kochi,27,22,North Indian,22,UPI,438.18,18.76,25,30,4.3,0
+SIM-00449,Zomato,2025-12-23,Chennai,33,11,Biryani,23,UPI,164.09,26.4,25,20,5.0,0
+SIM-00450,Swiggy,2025-11-02,Hyderabad,43,22,Chinese,22,Cash,385.38,29.62,15,28,4.7,0
+SIM-00451,Zomato,2025-03-11,Bengaluru,28,11,Chinese,16,Wallet,539.28,57.84,30,29,4.1,0
+SIM-00452,Zomato,2025-01-07,Chennai,34,21,Chinese,17,Cash,363.25,12.54,0,30,3.0,0
+SIM-00453,Swiggy,2025-01-19,Bengaluru,41,27,Biryani,16,UPI,386.29,82.84,0,25,4.7,0
+SIM-00454,Swiggy,2025-08-06,Bengaluru,26,15,Chinese,12,UPI,444.36,70.99,0,30,4.3,0
+SIM-00455,Zomato,2025-02-27,Kochi,42,15,Biryani,23,UPI,401.11,23.55,20,42,4.1,0
+SIM-00456,Zomato,2025-03-26,Bengaluru,23,11,Healthy,19,Cash,265.42,21.69,40,51,5.0,0
+SIM-00457,Swiggy,2025-11-06,Mumbai,24,25,Desserts,15,Card,414.55,38.53,25,18,3.7,0
+SIM-00458,Zomato,2025-11-15,Mumbai,28,20,Chinese,22,UPI,569.11,93.59,30,24,2.3,0
+SIM-00459,Zomato,2025-11-03,Hyderabad,30,18,Biryani,19,Card,262.32,53.42,20,29,3.5,0
+SIM-00460,Swiggy,2025-04-03,Hyderabad,19,0,Fast Food,9,UPI,363.83,25.73,30,41,4.1,0
+SIM-00461,Zomato,2025-08-15,Hyderabad,59,3,Chinese,13,Card,212.76,22.12,40,34,4.2,0
+SIM-00462,Swiggy,2025-08-11,Chennai,31,0,Fast Food,21,UPI,561.21,73.24,20,27,3.4,0
+SIM-00463,Zomato,2025-03-09,Chennai,52,29,Chinese,22,Card,406.15,35.15,40,42,2.9,0
+SIM-00464,Swiggy,2025-07-22,Hyderabad,56,29,North Indian,14,Card,292.47,32.44,25,43,3.6,0
+SIM-00465,Swiggy,2025-07-11,Hyderabad,52,2,Chinese,23,Card,433.84,10.09,30,34,3.4,0
+SIM-00466,Zomato,2025-05-25,Chennai,53,1,North Indian,22,UPI,239.46,8.83,15,29,4.5,0
+SIM-00467,Swiggy,2025-10-02,Chennai,22,27,Chinese,22,Cash,264.98,23.38,25,36,3.5,0
+SIM-00468,Zomato,2025-09-05,Chennai,33,18,Fast Food,15,Card,200.98,40.45,25,34,3.8,0
+SIM-00469,Swiggy,2025-07-14,Bengaluru,50,10,Healthy,9,UPI,259.98,19.98,40,32,3.7,0
+SIM-00470,Zomato,2025-09-22,Bengaluru,42,21,North Indian,22,UPI,623.6,34.27,40,31,4.4,0
+SIM-00471,Zomato,2025-10-06,Kochi,18,8,Desserts,18,Card,310.03,50.67,20,44,3.8,1
+SIM-00472,Zomato,2025-07-26,Chennai,42,6,Fast Food,21,UPI,489.93,102.3,40,38,3.9,0
+SIM-00473,Swiggy,2025-04-08,Hyderabad,52,12,North Indian,22,UPI,294.55,29.75,40,43,3.9,0
+SIM-00474,Swiggy,2025-10-04,Hyderabad,53,31,South Indian,12,UPI,533.93,1.01,25,46,3.8,0
+SIM-00475,Zomato,2025-09-19,Mumbai,34,26,North Indian,22,UPI,266.09,40.28,0,40,3.1,0
+SIM-00476,Zomato,2025-12-25,Kochi,28,6,South Indian,23,UPI,425.88,38.89,0,31,3.7,0
+SIM-00477,Zomato,2025-02-24,Hyderabad,31,19,South Indian,22,Card,427.93,63.42,0,45,3.5,0
+SIM-00478,Swiggy,2025-06-03,Hyderabad,30,30,Chinese,19,UPI,769.17,46.99,0,38,5.0,0
+SIM-00479,Zomato,2025-12-04,Chennai,32,33,Fast Food,22,Card,514.56,0.27,40,59,2.9,0
+SIM-00480,Swiggy,2025-07-07,Bengaluru,30,26,North Indian,20,UPI,331.06,25.09,15,37,3.5,0
+SIM-00481,Swiggy,2025-12-11,Bengaluru,37,4,South Indian,22,UPI,522.76,81.06,30,40,3.9,0
+SIM-00482,Zomato,2025-01-05,Hyderabad,19,8,North Indian,22,UPI,740.73,64.06,25,39,3.6,0
+SIM-00483,Swiggy,2025-01-13,Mumbai,29,7,Fast Food,22,Cash,175.55,8.46,25,33,4.9,0
+SIM-00484,Zomato,2025-10-18,Hyderabad,31,5,Chinese,17,Wallet,293.63,29.97,15,34,4.0,0
+SIM-00485,Swiggy,2025-05-11,Chennai,24,6,Fast Food,11,UPI,384.47,63.64,25,37,3.6,0
+SIM-00486,Swiggy,2025-07-09,Hyderabad,55,11,South Indian,15,UPI,357.44,9.39,25,39,4.3,0
+SIM-00487,Swiggy,2025-06-06,Kochi,47,19,North Indian,20,UPI,370.09,56.32,25,44,5.0,0
+SIM-00488,Zomato,2025-05-29,Hyderabad,57,13,Healthy,20,UPI,224.37,32.94,15,39,4.7,0
+SIM-00489,Zomato,2025-12-09,Kochi,42,14,North Indian,21,Cash,630.59,51.43,30,32,4.1,0
+SIM-00490,Zomato,2025-02-04,Mumbai,22,8,North Indian,19,UPI,206.61,44.11,0,33,4.2,0
+SIM-00491,Zomato,2025-10-09,Mumbai,56,5,North Indian,22,Wallet,389.97,76.76,25,24,4.2,0
+SIM-00492,Zomato,2025-11-21,Chennai,37,34,Healthy,23,Card,576.87,40.12,20,51,3.9,0
+SIM-00493,Zomato,2025-08-28,Bengaluru,47,20,Fast Food,16,UPI,415.47,2.84,15,31,3.6,0
+SIM-00494,Zomato,2025-05-25,Hyderabad,34,8,Fast Food,22,Cash,273.09,18.52,30,45,4.4,0
+SIM-00495,Swiggy,2025-02-28,Hyderabad,39,28,Healthy,21,UPI,217.7,9.8,0,36,3.9,1
+SIM-00496,Swiggy,2025-09-07,Hyderabad,39,29,North Indian,20,Cash,385.5,46.41,40,37,3.8,0
+SIM-00497,Swiggy,2025-06-21,Chennai,30,33,Healthy,14,UPI,306.45,61.94,40,33,3.4,0
+SIM-00498,Swiggy,2025-02-24,Bengaluru,41,5,South Indian,22,Cash,450.78,86.31,20,27,4.2,0
+SIM-00499,Zomato,2025-05-12,Kochi,49,22,Desserts,23,Card,209.78,14.11,20,27,3.0,0
+SIM-00500,Swiggy,2025-12-17,Bengaluru,18,34,Chinese,21,UPI,541.96,51.1,0,50,3.4,0
+SIM-00501,Swiggy,2025-04-07,Chennai,23,28,Chinese,23,Cash,437.33,3.52,40,35,3.4,0
+SIM-00502,Zomato,2025-03-07,Chennai,54,7,Healthy,23,UPI,448.48,53.69,25,46,4.0,0
+SIM-00503,Zomato,2025-09-06,Chennai,42,31,North Indian,18,UPI,636.16,8.87,0,48,5.0,0
+SIM-00504,Zomato,2025-03-14,Bengaluru,59,14,Healthy,21,Cash,354.33,73.17,25,32,4.6,1
+SIM-00505,Swiggy,2025-12-02,Mumbai,44,17,Chinese,20,UPI,311.13,59.34,0,38,4.7,0
+SIM-00506,Swiggy,2025-11-10,Bengaluru,46,19,Desserts,23,Cash,337.84,15.92,25,34,4.6,0
+SIM-00507,Zomato,2025-12-25,Mumbai,56,26,Healthy,11,Card,391.12,60.18,25,26,4.9,0
+SIM-00508,Swiggy,2025-11-30,Bengaluru,46,4,North Indian,19,Card,406.36,50.78,0,32,5.0,0
+SIM-00509,Swiggy,2025-03-30,Chennai,32,18,Healthy,22,UPI,295.4,52.08,30,39,3.3,0
+SIM-00510,Swiggy,2025-03-19,Hyderabad,40,28,Fast Food,17,UPI,116.54,12.2,15,30,3.7,0
+SIM-00511,Zomato,2025-05-06,Bengaluru,28,19,Desserts,22,Wallet,335.86,14.17,25,33,4.6,0
+SIM-00512,Zomato,2025-06-21,Bengaluru,32,9,North Indian,19,UPI,473.97,66.72,25,34,4.2,0
+SIM-00513,Zomato,2025-11-18,Bengaluru,47,1,Fast Food,23,Card,440.44,7.78,40,55,3.9,0
+SIM-00514,Zomato,2025-09-25,Mumbai,24,19,Desserts,23,UPI,599.93,77.16,25,19,4.0,0
+SIM-00515,Zomato,2025-08-24,Kochi,46,24,Fast Food,17,UPI,713.32,33.38,40,41,3.4,0
+SIM-00516,Swiggy,2025-11-17,Chennai,43,19,North Indian,22,Card,533.9,80.45,20,32,5.0,1
+SIM-00517,Zomato,2025-08-24,Hyderabad,31,34,South Indian,18,Cash,627.38,114.29,30,30,3.5,0
+SIM-00518,Swiggy,2025-05-19,Hyderabad,19,21,Biryani,21,Cash,535.02,12.89,15,31,4.6,0
+SIM-00519,Swiggy,2025-05-31,Chennai,48,17,North Indian,21,Cash,676.48,59.57,30,40,4.1,0
+SIM-00520,Zomato,2025-07-08,Kochi,53,1,Desserts,22,UPI,697.63,112.58,0,43,2.8,0
+SIM-00521,Swiggy,2025-02-02,Kochi,49,19,Healthy,8,UPI,562.67,20.26,40,36,3.3,0
+SIM-00522,Swiggy,2025-09-28,Chennai,36,5,North Indian,15,UPI,525.96,65.55,40,44,3.4,0
+SIM-00523,Swiggy,2025-08-27,Mumbai,46,25,South Indian,21,Cash,389.22,57.53,20,45,4.2,0
+SIM-00524,Zomato,2025-09-24,Kochi,35,5,Desserts,20,UPI,413.8,32.3,25,43,3.6,0
+SIM-00525,Swiggy,2025-07-14,Mumbai,33,31,North Indian,20,Card,369.32,67.6,25,29,4.1,0
+SIM-00526,Swiggy,2025-10-13,Hyderabad,32,10,Fast Food,9,UPI,513.19,57.65,15,38,2.9,0
+SIM-00527,Zomato,2025-12-13,Kochi,27,15,Desserts,18,Cash,311.95,43.03,30,40,5.0,0
+SIM-00528,Swiggy,2025-07-28,Bengaluru,59,5,Fast Food,22,Cash,391.33,12.13,30,27,4.2,0
+SIM-00529,Zomato,2025-06-12,Bengaluru,46,7,Chinese,9,Cash,100.0,0.51,25,22,4.5,0
+SIM-00530,Zomato,2025-02-08,Mumbai,25,32,Desserts,19,UPI,678.46,7.57,0,18,3.8,0
+SIM-00531,Zomato,2025-10-12,Chennai,55,9,Fast Food,23,Wallet,386.93,76.95,40,37,3.4,0
+SIM-00532,Swiggy,2025-11-26,Bengaluru,24,17,South Indian,9,UPI,488.34,94.83,0,37,5.0,0
+SIM-00533,Swiggy,2025-09-13,Bengaluru,43,34,Fast Food,22,UPI,638.67,113.47,25,23,3.0,0
+SIM-00534,Swiggy,2025-11-12,Chennai,25,21,Biryani,16,UPI,465.04,20.42,0,43,4.0,0
+SIM-00535,Zomato,2025-11-11,Kochi,33,1,Desserts,22,UPI,636.65,73.6,0,37,3.0,0
+SIM-00536,Swiggy,2025-10-19,Bengaluru,46,12,Fast Food,22,Card,233.74,40.94,0,46,3.5,0
+SIM-00537,Swiggy,2025-07-03,Kochi,60,13,Chinese,23,UPI,779.61,115.72,20,37,3.4,0
+SIM-00538,Swiggy,2025-02-06,Hyderabad,60,9,North Indian,15,UPI,583.07,14.82,25,24,3.6,0
+SIM-00539,Zomato,2025-01-02,Hyderabad,56,8,South Indian,20,Card,451.38,88.93,25,40,3.8,0
+SIM-00540,Swiggy,2025-03-16,Chennai,28,17,North Indian,22,Cash,633.76,22.4,30,40,2.1,0
+SIM-00541,Zomato,2025-06-07,Kochi,22,13,Healthy,16,Card,244.7,9.25,30,31,4.0,0
+SIM-00542,Swiggy,2025-09-29,Bengaluru,56,10,South Indian,15,Card,376.71,74.67,0,21,4.1,0
+SIM-00543,Swiggy,2025-06-16,Mumbai,57,14,Biryani,8,UPI,636.64,67.88,0,35,2.9,0
+SIM-00544,Swiggy,2025-01-09,Bengaluru,29,12,South Indian,23,Cash,139.94,11.48,25,25,5.0,0
+SIM-00545,Zomato,2025-03-18,Kochi,18,8,South Indian,21,UPI,504.07,61.4,25,46,3.4,0
+SIM-00546,Swiggy,2025-12-24,Kochi,45,15,Chinese,21,UPI,499.83,107.92,25,30,4.0,0
+SIM-00547,Swiggy,2025-12-27,Mumbai,21,32,Chinese,22,UPI,715.38,18.83,15,50,3.4,0
+SIM-00548,Zomato,2025-05-18,Kochi,19,17,Biryani,20,Card,182.56,30.4,30,17,4.1,0
+SIM-00549,Zomato,2025-10-21,Chennai,58,20,Healthy,20,UPI,661.44,48.65,0,37,4.7,0
+SIM-00550,Zomato,2025-09-20,Mumbai,39,34,Biryani,19,Card,336.08,8.65,25,49,5.0,0
+SIM-00551,Zomato,2025-12-06,Hyderabad,22,21,North Indian,21,UPI,352.95,32.76,0,28,4.7,0
+SIM-00552,Swiggy,2025-11-20,Chennai,46,7,Biryani,14,UPI,236.7,28.58,25,33,4.9,0
+SIM-00553,Zomato,2025-08-18,Bengaluru,33,13,North Indian,23,UPI,256.82,11.64,20,32,5.0,0
+SIM-00554,Swiggy,2025-05-25,Kochi,41,17,Biryani,22,UPI,480.53,42.84,30,28,4.4,0
+SIM-00555,Zomato,2025-08-17,Kochi,56,16,Fast Food,18,UPI,253.15,35.4,0,38,4.8,0
+SIM-00556,Zomato,2025-04-27,Mumbai,28,5,Chinese,21,Card,531.04,67.35,25,24,4.7,0
+SIM-00557,Zomato,2025-05-08,Kochi,45,3,North Indian,12,Card,320.56,51.0,0,35,3.9,0
+SIM-00558,Zomato,2025-08-11,Kochi,53,12,North Indian,23,UPI,238.04,43.8,30,41,4.0,0
+SIM-00559,Zomato,2025-07-28,Mumbai,36,31,South Indian,23,Card,340.83,30.68,0,34,3.0,0
+SIM-00560,Zomato,2025-08-01,Chennai,59,25,Biryani,23,UPI,470.51,43.78,0,27,4.4,0
+SIM-00561,Zomato,2025-05-21,Bengaluru,37,29,Biryani,18,UPI,378.4,41.35,30,45,2.8,0
+SIM-00562,Swiggy,2025-05-30,Hyderabad,37,6,Healthy,13,UPI,425.13,52.97,0,41,2.7,0
+SIM-00563,Swiggy,2025-01-04,Chennai,56,14,North Indian,14,UPI,524.43,12.5,15,25,4.3,0
+SIM-00564,Swiggy,2025-08-08,Mumbai,45,20,Fast Food,10,UPI,582.36,40.05,30,22,3.5,0
+SIM-00565,Zomato,2025-07-30,Chennai,55,15,South Indian,11,Card,373.49,14.12,30,27,4.2,0
+SIM-00566,Swiggy,2025-12-08,Hyderabad,51,14,Fast Food,10,UPI,263.37,22.36,30,39,3.9,0
+SIM-00567,Swiggy,2025-07-04,Mumbai,48,12,Chinese,23,Cash,431.41,92.38,20,36,3.9,1
+SIM-00568,Swiggy,2025-06-20,Chennai,28,1,South Indian,10,UPI,490.6,62.9,25,41,3.2,0
+SIM-00569,Zomato,2025-01-25,Bengaluru,35,30,Fast Food,12,Card,200.89,18.98,30,33,4.8,0
+SIM-00570,Zomato,2025-03-13,Mumbai,55,32,South Indian,22,Cash,286.41,35.66,0,28,4.1,0
+SIM-00571,Zomato,2025-05-04,Bengaluru,44,2,Fast Food,21,UPI,312.12,45.94,30,44,4.1,1
+SIM-00572,Swiggy,2025-05-18,Kochi,30,14,Desserts,22,UPI,388.83,37.21,0,29,3.4,0
+SIM-00573,Swiggy,2025-05-13,Chennai,32,18,North Indian,21,Card,305.84,30.12,40,36,3.7,0
+SIM-00574,Swiggy,2025-05-24,Mumbai,51,27,Healthy,23,Wallet,526.06,81.18,25,20,4.9,0
+SIM-00575,Swiggy,2025-10-08,Kochi,25,34,Fast Food,21,Wallet,179.23,2.4,25,29,4.8,0
+SIM-00576,Swiggy,2025-02-17,Mumbai,22,14,Biryani,20,UPI,183.04,21.75,25,43,3.3,0
+SIM-00577,Zomato,2025-05-02,Mumbai,50,26,Desserts,21,Cash,369.92,44.54,15,30,3.8,0
+SIM-00578,Zomato,2025-03-01,Mumbai,30,32,Desserts,19,UPI,393.65,65.54,20,43,3.2,0
+SIM-00579,Zomato,2025-04-23,Chennai,50,29,Desserts,18,UPI,201.8,43.63,30,15,3.8,0
+SIM-00580,Swiggy,2025-09-07,Bengaluru,40,10,Biryani,20,Card,328.99,57.59,25,29,3.3,0
+SIM-00581,Swiggy,2025-01-18,Chennai,60,28,Fast Food,13,UPI,359.84,39.88,25,32,4.1,0
+SIM-00582,Zomato,2025-05-04,Kochi,40,14,South Indian,22,Card,361.01,13.46,15,52,4.2,0
+SIM-00583,Swiggy,2025-01-09,Mumbai,55,0,North Indian,16,Cash,442.78,57.3,30,23,3.7,0
+SIM-00584,Swiggy,2025-12-15,Hyderabad,54,26,Fast Food,13,UPI,320.76,58.87,20,40,3.7,0
+SIM-00585,Swiggy,2025-09-23,Chennai,27,29,North Indian,16,Card,641.68,131.63,15,44,3.7,0
+SIM-00586,Zomato,2025-03-30,Chennai,60,12,South Indian,22,UPI,493.23,89.55,40,30,4.9,0
+SIM-00587,Zomato,2025-03-14,Hyderabad,50,15,North Indian,18,UPI,298.93,12.43,25,33,3.8,0
+SIM-00588,Swiggy,2025-02-06,Chennai,22,12,Fast Food,21,UPI,434.18,68.06,25,35,3.4,0
+SIM-00589,Zomato,2025-06-22,Mumbai,18,4,South Indian,22,Wallet,438.6,84.93,40,23,3.7,0
+SIM-00590,Zomato,2025-10-03,Mumbai,29,34,Fast Food,10,UPI,602.21,90.23,20,32,3.5,0
+SIM-00591,Zomato,2025-08-02,Mumbai,18,0,Biryani,22,UPI,329.94,49.78,40,47,4.1,0
+SIM-00592,Zomato,2025-11-18,Hyderabad,33,19,Biryani,18,Card,535.1,58.88,30,41,3.7,0
+SIM-00593,Swiggy,2025-05-06,Hyderabad,60,0,South Indian,15,Wallet,426.28,59.74,25,33,4.2,0
+SIM-00594,Zomato,2025-04-12,Bengaluru,38,24,Fast Food,21,Wallet,643.73,41.69,15,37,4.6,0
+SIM-00595,Swiggy,2025-06-24,Kochi,19,31,Fast Food,23,Card,613.63,11.99,0,39,4.7,0
+SIM-00596,Zomato,2025-03-15,Chennai,39,22,Fast Food,17,UPI,449.55,81.86,20,43,2.7,0
+SIM-00597,Zomato,2025-12-23,Mumbai,27,21,Desserts,20,Card,380.66,78.98,0,31,4.6,0
+SIM-00598,Zomato,2025-03-09,Kochi,54,28,South Indian,17,Cash,495.99,93.49,0,50,3.9,0
+SIM-00599,Zomato,2025-06-24,Chennai,21,34,Healthy,20,Cash,392.93,28.87,25,48,3.5,0
+SIM-00600,Zomato,2025-07-10,Kochi,51,30,North Indian,21,Cash,672.05,13.83,30,42,4.0,1
+SIM-00601,Zomato,2025-01-21,Chennai,37,8,Biryani,21,UPI,431.77,26.61,0,28,3.1,0
+SIM-00602,Zomato,2025-06-20,Kochi,18,19,Fast Food,21,UPI,359.15,66.59,30,27,5.0,1
+SIM-00603,Zomato,2025-06-15,Hyderabad,46,28,South Indian,12,Card,351.06,50.65,40,33,4.5,0
+SIM-00604,Swiggy,2025-04-05,Mumbai,37,10,Biryani,21,UPI,238.04,50.62,30,35,3.2,0
+SIM-00605,Zomato,2025-02-16,Hyderabad,51,23,North Indian,21,UPI,503.48,37.96,30,20,3.8,0
+SIM-00606,Zomato,2025-01-17,Hyderabad,44,0,Biryani,21,UPI,297.0,36.03,30,40,2.7,0
+SIM-00607,Swiggy,2025-01-04,Bengaluru,51,30,Fast Food,10,Card,584.72,101.63,15,46,3.6,1
+SIM-00608,Zomato,2025-06-25,Chennai,37,21,North Indian,19,Cash,226.06,11.64,20,41,3.5,0
+SIM-00609,Zomato,2025-02-02,Kochi,18,26,North Indian,19,Cash,439.09,93.13,40,30,3.3,1
+SIM-00610,Zomato,2025-12-17,Bengaluru,23,28,Biryani,10,Cash,592.53,77.22,30,29,4.7,0
+SIM-00611,Zomato,2025-03-31,Chennai,37,7,South Indian,15,Cash,100.0,0.17,30,39,4.6,0
+SIM-00612,Swiggy,2025-08-27,Hyderabad,35,15,Biryani,19,Card,722.74,4.0,40,33,4.2,1
+SIM-00613,Zomato,2025-09-03,Kochi,52,30,Biryani,22,UPI,356.21,69.14,15,40,3.6,0
+SIM-00614,Swiggy,2025-06-30,Mumbai,35,5,Desserts,15,Card,441.16,62.63,20,39,4.1,1
+SIM-00615,Zomato,2025-11-19,Chennai,54,28,South Indian,22,UPI,505.72,84.9,25,46,3.8,0
+SIM-00616,Zomato,2025-02-10,Mumbai,26,10,Desserts,20,UPI,528.92,91.23,0,26,3.5,0
+SIM-00617,Swiggy,2025-03-27,Chennai,34,20,Healthy,22,UPI,461.08,42.65,25,36,3.4,0
+SIM-00618,Swiggy,2025-04-03,Chennai,50,17,North Indian,20,Cash,569.61,100.08,30,31,4.0,0
+SIM-00619,Swiggy,2025-02-19,Hyderabad,23,24,Chinese,20,Cash,497.86,102.69,25,33,4.4,0
+SIM-00620,Swiggy,2025-04-18,Mumbai,31,29,South Indian,21,Wallet,684.13,25.91,20,42,3.8,0
+SIM-00621,Swiggy,2025-04-25,Kochi,50,12,Chinese,23,Wallet,498.35,83.78,30,43,3.9,0
+SIM-00622,Swiggy,2025-10-07,Chennai,43,6,Biryani,20,Cash,714.7,48.4,0,47,2.8,0
+SIM-00623,Swiggy,2025-04-21,Kochi,51,14,Fast Food,20,UPI,555.16,39.27,40,38,4.2,0
+SIM-00624,Swiggy,2025-11-16,Chennai,40,21,Fast Food,21,Cash,149.14,13.54,0,33,4.2,0
+SIM-00625,Zomato,2025-10-10,Mumbai,54,26,Chinese,22,Cash,811.67,154.23,40,34,5.0,0
+SIM-00626,Swiggy,2025-11-26,Mumbai,55,26,North Indian,10,Cash,333.85,1.62,25,18,3.9,0
+SIM-00627,Swiggy,2025-02-08,Bengaluru,59,11,South Indian,20,UPI,644.33,61.51,20,46,4.0,1
+SIM-00628,Swiggy,2025-12-26,Bengaluru,23,32,Biryani,20,UPI,424.02,63.44,25,31,5.0,0
+SIM-00629,Zomato,2025-08-13,Chennai,43,2,Fast Food,23,Wallet,579.16,14.07,15,41,3.9,0
+SIM-00630,Swiggy,2025-12-25,Bengaluru,22,4,Chinese,20,UPI,316.73,55.2,20,40,3.8,0
+SIM-00631,Zomato,2025-05-10,Kochi,27,0,Biryani,20,UPI,513.86,106.48,30,25,3.6,1
+SIM-00632,Swiggy,2025-12-14,Bengaluru,30,32,North Indian,23,UPI,382.02,7.64,30,26,5.0,0
+SIM-00633,Swiggy,2025-08-03,Chennai,45,6,South Indian,19,UPI,656.85,22.1,0,48,3.0,0
+SIM-00634,Swiggy,2025-01-27,Chennai,36,21,South Indian,13,UPI,485.8,104.11,30,37,4.1,0
+SIM-00635,Swiggy,2025-05-30,Mumbai,55,28,Healthy,15,Wallet,560.39,24.39,30,29,3.9,0
+SIM-00636,Zomato,2025-02-20,Chennai,30,26,Desserts,11,Cash,100.0,1.74,30,35,3.7,0
+SIM-00637,Swiggy,2025-12-10,Bengaluru,44,33,Fast Food,8,Wallet,407.16,85.29,20,44,2.9,0
+SIM-00638,Swiggy,2025-04-22,Hyderabad,50,1,North Indian,19,UPI,481.58,94.57,0,42,4.7,0
+SIM-00639,Zomato,2025-03-23,Hyderabad,60,14,South Indian,22,UPI,453.54,65.43,40,23,4.0,0
+SIM-00640,Zomato,2025-07-21,Chennai,28,17,Desserts,22,UPI,564.17,68.44,20,51,3.0,0
+SIM-00641,Zomato,2025-06-05,Chennai,49,24,Chinese,9,UPI,365.11,73.84,20,45,4.6,0
+SIM-00642,Zomato,2025-02-05,Bengaluru,21,21,Healthy,20,UPI,427.32,61.63,30,35,3.5,0
+SIM-00643,Zomato,2025-10-26,Mumbai,41,19,Biryani,13,Cash,597.18,86.5,15,25,4.4,0
+SIM-00644,Swiggy,2025-11-05,Mumbai,35,10,Fast Food,23,Wallet,100.0,18.56,30,43,4.3,0
+SIM-00645,Zomato,2025-09-29,Kochi,59,3,Biryani,13,Card,508.4,73.06,0,40,4.1,0
+SIM-00646,Swiggy,2025-08-14,Bengaluru,51,15,Healthy,21,UPI,369.92,40.99,30,21,2.8,0
+SIM-00647,Swiggy,2025-05-27,Bengaluru,57,9,Fast Food,18,UPI,283.15,24.28,40,32,4.7,0
+SIM-00648,Zomato,2025-07-17,Mumbai,54,19,Desserts,21,UPI,470.48,52.08,40,64,3.7,1
+SIM-00649,Zomato,2025-07-10,Kochi,35,27,Biryani,19,UPI,604.12,69.44,40,36,3.6,0
+SIM-00650,Zomato,2025-03-02,Bengaluru,49,19,South Indian,22,UPI,575.87,45.71,40,29,4.1,0
+SIM-00651,Swiggy,2025-01-30,Bengaluru,19,20,Biryani,15,UPI,399.73,39.41,15,25,3.2,0
+SIM-00652,Zomato,2025-04-03,Chennai,41,1,North Indian,23,Card,551.36,97.27,40,52,3.9,0
+SIM-00653,Swiggy,2025-06-15,Bengaluru,20,22,Desserts,20,Cash,550.21,50.42,40,42,2.9,0
+SIM-00654,Zomato,2025-02-28,Chennai,49,15,Biryani,22,UPI,406.89,2.29,25,49,3.6,0
+SIM-00655,Zomato,2025-02-08,Hyderabad,59,4,Fast Food,22,UPI,316.04,19.68,20,38,3.9,0
+SIM-00656,Zomato,2025-11-07,Mumbai,47,7,Fast Food,23,UPI,324.71,16.55,0,47,4.5,0
+SIM-00657,Zomato,2025-05-17,Kochi,54,27,Fast Food,15,UPI,545.68,95.27,25,28,3.7,0
+SIM-00658,Zomato,2025-08-02,Kochi,28,32,North Indian,17,Card,413.68,40.89,30,37,4.7,0
+SIM-00659,Swiggy,2025-07-11,Kochi,60,17,South Indian,16,Cash,263.07,16.22,20,37,4.4,0
+SIM-00660,Swiggy,2025-09-26,Mumbai,41,34,South Indian,16,Cash,167.27,29.83,20,46,3.5,0
+SIM-00661,Swiggy,2025-09-28,Hyderabad,47,6,Fast Food,21,Card,544.77,2.3,25,37,3.1,0
+SIM-00662,Zomato,2025-04-19,Chennai,51,10,Fast Food,23,UPI,337.98,12.96,0,30,3.3,0
+SIM-00663,Swiggy,2025-11-06,Hyderabad,45,32,South Indian,23,UPI,469.56,85.43,40,35,4.0,0
+SIM-00664,Swiggy,2025-05-16,Chennai,31,6,Biryani,20,UPI,605.96,73.41,20,19,3.7,0
+SIM-00665,Zomato,2025-11-01,Bengaluru,44,23,Chinese,21,UPI,223.66,38.07,0,15,5.0,0
+SIM-00666,Zomato,2025-05-28,Chennai,46,7,Fast Food,22,Cash,413.23,76.2,0,43,3.4,0
+SIM-00667,Zomato,2025-02-10,Hyderabad,54,11,Chinese,23,UPI,394.4,81.73,30,33,3.6,0
+SIM-00668,Zomato,2025-10-05,Kochi,38,16,South Indian,14,UPI,476.96,6.66,40,34,4.4,0
+SIM-00669,Zomato,2025-01-12,Hyderabad,39,12,Biryani,20,UPI,605.87,106.53,0,43,3.4,0
+SIM-00670,Swiggy,2025-10-09,Chennai,39,30,Fast Food,22,UPI,220.58,34.39,0,47,3.8,0
+SIM-00671,Zomato,2025-01-16,Kochi,22,34,North Indian,18,Wallet,505.47,23.02,20,41,4.4,0
+SIM-00672,Zomato,2025-03-17,Bengaluru,21,17,Healthy,19,UPI,574.73,117.8,15,53,3.9,0
+SIM-00673,Zomato,2025-08-09,Chennai,18,18,Biryani,23,UPI,392.04,34.86,30,41,3.9,0
+SIM-00674,Swiggy,2025-12-10,Bengaluru,46,1,Biryani,23,UPI,399.38,77.99,0,37,3.9,0
+SIM-00675,Zomato,2025-05-30,Bengaluru,36,8,Biryani,23,Cash,482.77,64.27,25,38,2.7,0
+SIM-00676,Zomato,2025-02-14,Hyderabad,55,1,Biryani,22,Card,471.72,54.67,20,24,4.5,0
+SIM-00677,Zomato,2025-03-27,Chennai,48,29,Chinese,16,Card,507.35,17.81,25,45,3.9,0
+SIM-00678,Swiggy,2025-11-24,Chennai,24,7,Fast Food,18,UPI,504.19,101.42,20,12,4.8,0
+SIM-00679,Zomato,2025-09-23,Hyderabad,22,11,Fast Food,20,UPI,272.7,33.4,0,31,4.6,0
+SIM-00680,Zomato,2025-02-06,Kochi,33,29,South Indian,20,Cash,568.54,0.76,15,36,3.7,0
+SIM-00681,Zomato,2025-05-21,Bengaluru,57,24,South Indian,20,UPI,595.02,2.39,0,29,4.9,0
+SIM-00682,Swiggy,2025-04-07,Kochi,20,21,North Indian,21,UPI,447.91,76.63,0,30,4.0,0
+SIM-00683,Zomato,2025-03-06,Mumbai,26,1,Desserts,19,Card,195.88,6.98,40,53,4.0,0
+SIM-00684,Zomato,2025-11-05,Kochi,19,19,Biryani,22,UPI,402.79,53.06,15,46,3.6,0
+SIM-00685,Swiggy,2025-08-14,Mumbai,35,19,Biryani,18,UPI,449.16,67.3,20,28,4.5,0
+SIM-00686,Zomato,2025-03-07,Kochi,60,11,Chinese,18,Cash,248.31,15.26,0,32,4.0,0
+SIM-00687,Swiggy,2025-08-26,Bengaluru,47,26,South Indian,12,UPI,365.98,45.84,30,23,5.0,0
+SIM-00688,Zomato,2025-05-31,Hyderabad,39,32,Fast Food,14,UPI,208.59,11.03,40,42,5.0,1
+SIM-00689,Swiggy,2025-01-23,Mumbai,24,9,Fast Food,22,UPI,511.09,106.4,30,32,4.8,0
+SIM-00690,Zomato,2025-06-14,Kochi,33,11,Biryani,19,Card,444.89,84.19,25,18,5.0,0
+SIM-00691,Zomato,2025-03-09,Bengaluru,40,11,Biryani,15,UPI,173.13,10.97,30,37,2.8,0
+SIM-00692,Zomato,2025-03-31,Mumbai,29,29,Biryani,22,UPI,472.72,55.0,20,40,2.9,0
+SIM-00693,Zomato,2025-11-17,Bengaluru,48,2,Biryani,20,Card,411.52,45.32,30,45,3.6,0
+SIM-00694,Zomato,2025-09-17,Bengaluru,60,31,Healthy,8,Card,497.46,105.07,30,35,3.8,0
+SIM-00695,Swiggy,2025-02-18,Hyderabad,26,27,Fast Food,18,Wallet,361.27,31.32,0,31,4.1,0
+SIM-00696,Swiggy,2025-11-07,Kochi,28,16,North Indian,13,UPI,299.78,37.08,25,52,2.7,0
+SIM-00697,Zomato,2025-07-29,Mumbai,23,20,North Indian,21,UPI,304.37,62.19,15,36,4.5,0
+SIM-00698,Zomato,2025-11-16,Mumbai,49,31,Chinese,17,Card,339.27,12.15,0,42,5.0,0
+SIM-00699,Swiggy,2025-09-30,Mumbai,37,26,South Indian,10,Card,422.82,51.21,30,29,5.0,0
+SIM-00700,Swiggy,2025-05-04,Bengaluru,30,9,South Indian,9,UPI,442.19,10.28,0,40,4.5,0
+SIM-00701,Zomato,2025-07-15,Kochi,27,1,Healthy,21,Card,391.39,53.17,30,23,4.3,0
+SIM-00702,Zomato,2025-07-13,Chennai,21,23,South Indian,8,UPI,356.5,28.68,40,32,3.7,0
+SIM-00703,Swiggy,2025-09-20,Bengaluru,38,5,Healthy,22,Cash,367.29,78.19,25,23,4.2,0
+SIM-00704,Swiggy,2025-04-01,Mumbai,47,3,Biryani,13,Cash,796.16,72.76,20,29,5.0,0
+SIM-00705,Swiggy,2025-05-02,Hyderabad,28,34,Desserts,21,UPI,304.39,9.12,25,45,3.6,0
+SIM-00706,Zomato,2025-03-31,Mumbai,18,16,Desserts,19,Wallet,336.3,61.7,30,30,3.9,0
+SIM-00707,Swiggy,2025-04-19,Hyderabad,38,22,Chinese,19,Wallet,914.08,165.07,15,40,4.5,0
+SIM-00708,Zomato,2025-02-28,Hyderabad,47,7,Desserts,10,UPI,483.15,73.86,15,50,4.6,0
+SIM-00709,Swiggy,2025-01-14,Kochi,32,3,South Indian,22,UPI,213.0,35.09,25,34,3.6,0
+SIM-00710,Swiggy,2025-12-10,Kochi,28,2,Healthy,23,Card,546.4,31.82,40,43,3.6,0
+SIM-00711,Zomato,2025-01-28,Kochi,24,12,South Indian,8,UPI,283.49,40.04,20,41,3.5,0
+SIM-00712,Zomato,2025-11-21,Chennai,50,0,South Indian,13,UPI,556.36,4.65,20,37,3.8,0
+SIM-00713,Zomato,2025-01-02,Bengaluru,55,14,Desserts,23,UPI,388.36,16.82,40,43,4.5,0
+SIM-00714,Zomato,2025-10-11,Mumbai,51,11,Desserts,20,Wallet,354.03,72.61,0,53,3.3,1
+SIM-00715,Zomato,2025-04-30,Kochi,40,18,Fast Food,12,UPI,661.37,107.56,0,30,4.9,0
+SIM-00716,Zomato,2025-07-08,Mumbai,49,20,Desserts,14,Cash,504.96,25.63,25,27,4.3,0
+SIM-00717,Zomato,2025-04-14,Hyderabad,35,10,North Indian,21,UPI,565.95,13.87,0,27,5.0,0
+SIM-00718,Swiggy,2025-06-29,Kochi,19,15,Desserts,21,UPI,485.24,101.3,15,43,4.0,0
+SIM-00719,Swiggy,2025-06-14,Kochi,33,2,South Indian,21,Cash,353.33,8.72,25,44,3.7,0
+SIM-00720,Zomato,2025-07-13,Bengaluru,48,10,South Indian,23,UPI,511.7,28.94,25,31,4.6,0
+SIM-00721,Swiggy,2025-05-24,Bengaluru,45,34,South Indian,20,UPI,601.38,24.16,25,15,4.0,0
+SIM-00722,Zomato,2025-07-15,Bengaluru,60,34,Chinese,17,UPI,440.21,0.72,20,30,3.0,0
+SIM-00723,Zomato,2025-10-29,Chennai,60,17,Chinese,20,Card,690.25,47.7,25,41,3.6,0
+SIM-00724,Swiggy,2025-06-08,Kochi,28,32,Fast Food,18,UPI,547.57,117.35,25,33,4.0,0
+SIM-00725,Zomato,2025-05-12,Kochi,18,17,South Indian,15,UPI,451.8,33.98,30,38,2.8,0
+SIM-00726,Swiggy,2025-02-18,Hyderabad,29,4,South Indian,9,UPI,457.72,50.78,30,29,4.2,0
+SIM-00727,Zomato,2025-05-12,Mumbai,55,30,Fast Food,18,UPI,440.59,72.3,30,45,2.5,0
+SIM-00728,Swiggy,2025-02-15,Bengaluru,52,14,North Indian,21,UPI,232.31,28.16,40,37,3.6,0
+SIM-00729,Swiggy,2025-03-08,Mumbai,22,21,Desserts,8,Card,406.49,66.5,30,39,4.0,0
+SIM-00730,Zomato,2025-12-14,Bengaluru,24,22,Healthy,19,UPI,453.18,65.96,0,37,3.9,0
+SIM-00731,Zomato,2025-02-02,Bengaluru,42,10,Chinese,21,UPI,357.59,47.88,40,41,3.5,0
+SIM-00732,Swiggy,2025-06-25,Kochi,46,25,Biryani,21,Card,470.65,67.27,40,38,3.7,0
+SIM-00733,Zomato,2025-11-01,Chennai,60,17,North Indian,22,Card,423.2,74.41,20,28,3.7,0
+SIM-00734,Zomato,2025-12-14,Chennai,50,12,North Indian,22,UPI,536.05,83.75,0,39,3.8,0
+SIM-00735,Swiggy,2025-02-23,Hyderabad,27,10,Biryani,21,UPI,519.47,90.49,25,41,3.8,0
+SIM-00736,Zomato,2025-03-01,Kochi,19,26,Biryani,11,UPI,445.07,14.26,20,46,3.2,0
+SIM-00737,Zomato,2025-05-16,Kochi,45,8,Biryani,20,Wallet,214.92,32.04,30,40,4.0,0
+SIM-00738,Swiggy,2025-07-22,Chennai,41,4,North Indian,21,UPI,688.61,111.65,25,25,4.4,0
+SIM-00739,Zomato,2025-12-17,Kochi,57,30,Biryani,16,UPI,398.72,26.31,0,29,4.1,0
+SIM-00740,Zomato,2025-03-17,Kochi,42,11,Chinese,9,UPI,407.87,78.48,15,32,5.0,0
+SIM-00741,Zomato,2025-03-02,Hyderabad,39,22,South Indian,15,UPI,368.62,24.71,40,38,3.7,0
+SIM-00742,Zomato,2025-04-03,Mumbai,31,25,South Indian,20,UPI,346.74,18.6,0,35,3.6,0
+SIM-00743,Zomato,2025-11-16,Chennai,21,29,Healthy,19,UPI,651.61,124.3,30,26,3.9,0
+SIM-00744,Swiggy,2025-01-11,Kochi,55,21,North Indian,13,Card,627.91,34.12,20,24,3.6,0
+SIM-00745,Zomato,2025-05-19,Mumbai,53,24,Biryani,22,Card,486.66,44.49,20,17,4.6,0
+SIM-00746,Swiggy,2025-02-13,Chennai,24,29,Desserts,23,Card,403.87,32.69,25,12,3.8,0
+SIM-00747,Zomato,2025-02-27,Hyderabad,48,33,Biryani,14,Cash,512.87,101.33,15,35,3.4,1
+SIM-00748,Swiggy,2025-12-01,Kochi,33,1,Desserts,23,UPI,431.07,43.17,25,55,3.5,0
+SIM-00749,Swiggy,2025-01-01,Chennai,36,26,Biryani,8,Wallet,391.47,59.8,30,50,3.2,0
+SIM-00750,Swiggy,2025-04-28,Kochi,54,6,South Indian,23,Card,470.72,82.23,0,25,3.1,0
+SIM-00751,Zomato,2025-12-01,Hyderabad,54,31,North Indian,23,Cash,353.83,48.88,20,37,3.5,1
+SIM-00752,Swiggy,2025-08-10,Bengaluru,26,1,Fast Food,8,Card,457.84,95.05,30,21,4.8,0
+SIM-00753,Swiggy,2025-01-27,Mumbai,31,8,Chinese,22,UPI,450.63,79.56,30,22,4.3,0
+SIM-00754,Zomato,2025-06-19,Kochi,53,6,North Indian,23,UPI,510.44,44.94,25,25,5.0,1
+SIM-00755,Zomato,2025-12-21,Hyderabad,57,21,South Indian,23,UPI,327.13,68.43,30,34,4.7,1
+SIM-00756,Swiggy,2025-05-27,Kochi,21,0,Chinese,23,UPI,526.52,60.76,0,32,4.5,0
+SIM-00757,Zomato,2025-07-12,Hyderabad,53,0,North Indian,20,UPI,284.05,1.41,0,38,5.0,0
+SIM-00758,Swiggy,2025-07-14,Chennai,39,17,North Indian,10,UPI,334.12,19.11,25,40,3.7,0
+SIM-00759,Swiggy,2025-08-30,Mumbai,43,34,Biryani,22,UPI,340.66,46.6,30,31,4.2,0
+SIM-00760,Zomato,2025-03-10,Hyderabad,21,18,Chinese,21,Wallet,259.19,8.94,30,36,3.8,0
+SIM-00761,Swiggy,2025-11-03,Bengaluru,47,15,Healthy,21,Card,572.35,73.54,15,24,5.0,0
+SIM-00762,Zomato,2025-12-27,Kochi,47,23,Healthy,19,Card,274.64,21.85,25,24,4.2,0
+SIM-00763,Zomato,2025-02-22,Chennai,46,19,North Indian,20,UPI,315.16,37.05,30,23,3.8,0
+SIM-00764,Zomato,2025-10-26,Chennai,51,13,Desserts,13,Card,608.31,0.25,15,42,4.2,0
+SIM-00765,Swiggy,2025-10-26,Kochi,58,20,Fast Food,22,Cash,334.41,62.42,25,31,3.7,0
+SIM-00766,Zomato,2025-09-28,Chennai,54,0,Desserts,10,Card,391.78,31.19,25,19,4.5,0
+SIM-00767,Zomato,2025-05-16,Bengaluru,50,8,North Indian,22,Card,268.2,8.27,15,35,4.1,0
+SIM-00768,Swiggy,2025-06-21,Bengaluru,60,23,South Indian,22,UPI,544.94,52.5,20,23,4.1,0
+SIM-00769,Swiggy,2025-11-03,Kochi,47,11,North Indian,20,UPI,547.01,58.51,15,49,4.2,0
+SIM-00770,Swiggy,2025-02-25,Bengaluru,46,1,Fast Food,20,Card,530.84,74.44,40,29,3.2,0
+SIM-00771,Zomato,2025-10-30,Bengaluru,41,4,Healthy,18,Wallet,500.63,57.77,15,42,3.9,1
+SIM-00772,Zomato,2025-12-03,Kochi,51,30,Desserts,23,UPI,431.04,4.13,0,46,3.5,0
+SIM-00773,Swiggy,2025-09-06,Chennai,21,11,Desserts,22,UPI,341.34,65.45,0,25,5.0,0
+SIM-00774,Zomato,2025-05-05,Bengaluru,39,0,Healthy,19,UPI,297.75,29.9,0,37,3.9,0
+SIM-00775,Zomato,2025-07-24,Kochi,36,25,Desserts,13,UPI,613.49,10.39,15,41,3.4,0
+SIM-00776,Zomato,2025-01-19,Chennai,57,18,North Indian,15,Wallet,534.72,90.91,25,37,2.9,0
+SIM-00777,Swiggy,2025-12-07,Kochi,21,15,Biryani,20,Card,316.0,45.89,0,37,4.6,0
+SIM-00778,Swiggy,2025-05-05,Mumbai,45,31,Chinese,23,UPI,425.97,60.86,20,22,4.0,0
+SIM-00779,Swiggy,2025-01-21,Chennai,25,10,North Indian,22,UPI,374.98,35.22,0,39,3.3,0
+SIM-00780,Zomato,2025-10-17,Mumbai,55,20,Fast Food,15,UPI,250.77,22.65,20,32,4.4,0
+SIM-00781,Zomato,2025-08-29,Mumbai,54,26,Healthy,22,UPI,446.65,52.7,0,39,4.2,0
+SIM-00782,Zomato,2025-08-16,Mumbai,28,21,South Indian,19,Card,357.68,3.98,25,44,4.2,0
+SIM-00783,Swiggy,2025-01-20,Chennai,55,7,Fast Food,22,Cash,277.12,18.23,30,40,3.8,0
+SIM-00784,Swiggy,2025-10-02,Chennai,39,23,South Indian,15,Card,198.13,43.06,30,37,3.9,0
+SIM-00785,Swiggy,2025-08-21,Hyderabad,59,26,North Indian,21,UPI,185.43,27.01,15,40,4.0,0
+SIM-00786,Zomato,2025-10-17,Kochi,49,4,North Indian,23,Card,364.29,33.57,40,42,4.0,0
+SIM-00787,Swiggy,2025-10-29,Mumbai,19,5,Biryani,16,Card,407.24,19.92,30,47,4.1,0
+SIM-00788,Zomato,2025-03-19,Bengaluru,26,23,Biryani,21,UPI,288.7,47.33,0,36,4.5,0
+SIM-00789,Zomato,2025-03-18,Kochi,35,4,North Indian,23,Card,517.61,29.64,20,37,3.8,0
+SIM-00790,Swiggy,2025-12-04,Bengaluru,27,30,South Indian,12,Card,410.17,14.65,30,42,3.3,0
+SIM-00791,Swiggy,2025-07-13,Bengaluru,23,3,South Indian,10,Cash,506.53,17.22,20,30,4.1,0
+SIM-00792,Swiggy,2025-06-09,Kochi,60,34,North Indian,21,UPI,392.56,62.98,20,22,4.7,0
+SIM-00793,Zomato,2025-04-15,Hyderabad,55,23,Fast Food,18,UPI,301.93,42.7,25,40,2.6,0
+SIM-00794,Zomato,2025-08-22,Kochi,36,15,Desserts,10,UPI,437.12,6.71,0,34,3.0,0
+SIM-00795,Swiggy,2025-10-03,Mumbai,27,9,Desserts,20,UPI,230.6,5.84,40,23,4.8,0
+SIM-00796,Swiggy,2025-01-01,Chennai,25,12,Chinese,22,UPI,500.92,69.85,0,39,4.8,0
+SIM-00797,Zomato,2025-07-21,Hyderabad,57,26,Fast Food,17,Cash,279.43,35.11,0,49,3.0,0
+SIM-00798,Swiggy,2025-12-29,Bengaluru,32,26,North Indian,18,UPI,557.73,84.17,0,19,4.3,0
+SIM-00799,Swiggy,2025-04-13,Kochi,18,7,North Indian,22,UPI,369.23,14.46,20,43,3.5,0
+SIM-00800,Swiggy,2025-04-13,Kochi,35,19,Healthy,20,Wallet,579.38,92.61,40,12,4.0,0
+SIM-00801,Swiggy,2025-11-17,Hyderabad,37,34,Biryani,22,UPI,251.61,51.82,30,30,4.4,0
+SIM-00802,Swiggy,2025-01-23,Hyderabad,44,9,Healthy,19,UPI,318.33,42.09,40,51,3.0,0
+SIM-00803,Zomato,2025-05-26,Bengaluru,32,24,Biryani,23,Card,477.14,20.59,25,33,3.5,0
+SIM-00804,Zomato,2025-06-17,Bengaluru,57,6,Desserts,21,UPI,595.57,89.04,20,37,3.6,1
+SIM-00805,Zomato,2025-10-19,Mumbai,45,29,Healthy,11,UPI,669.99,50.57,20,43,3.7,0
+SIM-00806,Zomato,2025-02-17,Mumbai,60,5,Chinese,23,Card,426.2,4.62,0,21,3.5,0
+SIM-00807,Zomato,2025-06-08,Chennai,33,10,North Indian,20,UPI,695.66,46.27,40,37,4.3,0
+SIM-00808,Swiggy,2025-02-25,Bengaluru,46,16,North Indian,12,UPI,376.55,75.02,25,35,3.5,0
+SIM-00809,Swiggy,2025-10-15,Bengaluru,33,12,North Indian,13,UPI,584.82,52.9,20,51,3.5,0
+SIM-00810,Zomato,2025-08-19,Chennai,48,5,North Indian,21,Cash,278.67,53.01,25,25,4.4,0
+SIM-00811,Swiggy,2025-07-01,Chennai,50,22,Chinese,9,UPI,483.03,54.05,30,31,4.1,0
+SIM-00812,Zomato,2025-05-24,Kochi,31,0,Desserts,17,Cash,100.0,11.37,15,28,4.7,0
+SIM-00813,Zomato,2025-02-25,Kochi,58,34,Biryani,12,UPI,251.76,0.29,30,27,3.6,0
+SIM-00814,Swiggy,2025-12-03,Chennai,54,1,Fast Food,19,Card,490.0,68.68,30,44,2.9,1
+SIM-00815,Zomato,2025-08-25,Hyderabad,56,11,North Indian,19,UPI,223.13,5.29,30,36,3.6,0
+SIM-00816,Zomato,2025-04-27,Kochi,27,32,Biryani,20,UPI,484.04,50.98,0,31,4.2,0
+SIM-00817,Swiggy,2025-06-01,Chennai,48,5,Chinese,17,Card,555.97,31.84,0,29,3.4,0
+SIM-00818,Swiggy,2025-09-23,Kochi,22,2,North Indian,9,Card,344.8,29.76,25,29,3.3,0
+SIM-00819,Zomato,2025-09-20,Bengaluru,22,26,South Indian,21,UPI,274.66,32.45,30,32,4.3,0
+SIM-00820,Zomato,2025-06-18,Hyderabad,59,2,Chinese,19,UPI,348.87,1.11,40,25,3.7,0
+SIM-00821,Swiggy,2025-04-21,Bengaluru,24,31,South Indian,21,UPI,275.13,17.23,25,32,3.3,0
+SIM-00822,Zomato,2025-08-29,Bengaluru,55,15,Biryani,11,UPI,404.82,88.14,15,33,4.8,0
+SIM-00823,Swiggy,2025-08-29,Mumbai,36,30,Biryani,8,Card,435.31,5.5,15,27,3.8,0
+SIM-00824,Zomato,2025-08-07,Kochi,31,8,Desserts,16,UPI,374.1,26.29,25,37,4.5,0
+SIM-00825,Zomato,2025-01-27,Kochi,21,4,North Indian,20,UPI,671.15,47.46,15,38,3.8,0
+SIM-00826,Swiggy,2025-06-22,Mumbai,47,33,Biryani,19,UPI,312.09,26.05,25,29,4.4,0
+SIM-00827,Zomato,2025-08-13,Chennai,49,26,Desserts,22,UPI,628.71,94.72,30,35,3.7,0
+SIM-00828,Zomato,2025-12-13,Kochi,38,31,South Indian,19,UPI,263.81,14.38,20,55,2.1,0
+SIM-00829,Zomato,2025-07-11,Chennai,52,11,Desserts,20,UPI,430.92,43.63,20,55,3.1,0
+SIM-00830,Swiggy,2025-05-06,Chennai,31,14,Fast Food,21,UPI,597.47,84.76,0,25,4.1,0
+SIM-00831,Swiggy,2025-07-22,Bengaluru,41,20,Chinese,8,Wallet,589.7,41.82,15,26,4.4,0
+SIM-00832,Swiggy,2025-03-06,Chennai,30,15,North Indian,20,UPI,356.96,74.51,30,24,3.0,0
+SIM-00833,Swiggy,2025-02-03,Hyderabad,43,8,Fast Food,18,Cash,503.26,108.47,20,44,3.8,0
+SIM-00834,Swiggy,2025-09-05,Bengaluru,23,13,North Indian,19,UPI,483.18,12.72,0,30,3.5,0
+SIM-00835,Zomato,2025-12-26,Mumbai,38,21,South Indian,11,UPI,339.01,25.64,0,38,4.0,0
+SIM-00836,Zomato,2025-11-05,Chennai,41,1,North Indian,22,UPI,512.39,23.44,0,54,3.8,0
+SIM-00837,Zomato,2025-08-02,Mumbai,41,11,Healthy,23,UPI,699.37,28.74,25,36,4.3,0
+SIM-00838,Swiggy,2025-01-15,Kochi,37,10,South Indian,8,Card,490.76,53.01,25,40,4.5,0
+SIM-00839,Swiggy,2025-12-27,Bengaluru,45,2,Chinese,21,Cash,504.95,62.63,25,39,4.1,0
+SIM-00840,Zomato,2025-06-14,Hyderabad,40,4,Chinese,22,Card,520.82,48.77,25,31,4.8,0
+SIM-00841,Swiggy,2025-04-16,Mumbai,30,17,Biryani,17,Card,200.85,12.04,0,44,3.6,0
+SIM-00842,Zomato,2025-11-22,Bengaluru,27,3,Fast Food,22,UPI,489.03,29.98,25,28,5.0,0
+SIM-00843,Zomato,2025-09-30,Mumbai,45,12,Biryani,21,UPI,267.49,58.38,0,48,3.0,0
+SIM-00844,Swiggy,2025-10-01,Kochi,58,19,South Indian,23,Cash,331.52,67.37,40,29,3.9,0
+SIM-00845,Swiggy,2025-04-12,Chennai,50,30,North Indian,23,UPI,744.29,12.43,0,30,4.8,0
+SIM-00846,Swiggy,2025-12-29,Bengaluru,45,3,Fast Food,9,UPI,382.01,55.18,20,24,4.7,0
+SIM-00847,Swiggy,2025-06-15,Chennai,57,15,Chinese,19,Wallet,308.97,31.06,0,26,4.5,0
+SIM-00848,Swiggy,2025-07-13,Mumbai,56,3,Biryani,20,Wallet,592.89,89.85,30,30,4.6,0
+SIM-00849,Zomato,2025-10-02,Hyderabad,39,15,Biryani,12,Card,277.85,36.49,0,14,2.8,0
+SIM-00850,Zomato,2025-08-29,Hyderabad,22,16,Fast Food,18,UPI,352.89,69.04,40,34,5.0,0
+SIM-00851,Zomato,2025-03-04,Bengaluru,45,27,Healthy,23,Cash,607.36,8.95,0,31,4.1,0
+SIM-00852,Zomato,2025-04-21,Mumbai,44,15,Fast Food,8,UPI,426.42,32.8,30,43,4.6,0
+SIM-00853,Zomato,2025-05-12,Chennai,29,32,South Indian,19,UPI,185.76,40.27,25,40,2.5,0
+SIM-00854,Swiggy,2025-12-12,Hyderabad,54,4,Fast Food,22,UPI,501.6,20.12,15,28,4.4,0
+SIM-00855,Swiggy,2025-09-18,Hyderabad,55,1,North Indian,18,Wallet,360.53,10.1,15,30,3.8,0
+SIM-00856,Zomato,2025-05-14,Hyderabad,32,0,Biryani,20,Wallet,650.98,104.4,20,34,4.6,0
+SIM-00857,Swiggy,2025-09-26,Hyderabad,38,12,North Indian,23,Card,329.07,56.28,30,47,4.0,0
+SIM-00858,Swiggy,2025-09-27,Chennai,26,6,South Indian,20,UPI,577.68,85.44,40,27,4.4,0
+SIM-00859,Zomato,2025-05-24,Hyderabad,25,3,Fast Food,12,UPI,686.35,117.2,0,30,3.5,0
+SIM-00860,Zomato,2025-05-28,Mumbai,29,8,North Indian,9,UPI,292.36,44.62,20,26,4.2,0
+SIM-00861,Zomato,2025-11-23,Bengaluru,33,34,North Indian,23,Cash,391.02,11.68,15,23,4.1,0
+SIM-00862,Zomato,2025-07-25,Chennai,29,28,Desserts,16,UPI,478.29,64.0,0,39,4.1,0
+SIM-00863,Swiggy,2025-02-24,Kochi,24,0,North Indian,20,UPI,291.4,49.8,25,36,4.4,0
+SIM-00864,Zomato,2025-09-20,Bengaluru,37,32,Fast Food,10,Card,460.54,87.69,20,48,3.9,0
+SIM-00865,Zomato,2025-08-04,Hyderabad,44,7,Chinese,19,UPI,386.26,20.92,15,45,3.0,0
+SIM-00866,Zomato,2025-07-05,Hyderabad,32,14,South Indian,23,Cash,383.24,10.74,40,58,3.9,1
+SIM-00867,Zomato,2025-09-22,Bengaluru,40,11,South Indian,20,UPI,427.34,73.43,30,35,5.0,0
+SIM-00868,Zomato,2025-11-28,Chennai,29,14,Biryani,23,Cash,430.69,24.31,30,34,5.0,0
+SIM-00869,Swiggy,2025-05-01,Mumbai,48,26,Healthy,16,UPI,444.58,3.12,0,22,2.3,0
+SIM-00870,Swiggy,2025-06-03,Kochi,45,24,North Indian,20,UPI,330.18,59.94,40,40,3.8,0
+SIM-00871,Swiggy,2025-03-11,Kochi,59,20,Healthy,22,UPI,336.72,37.48,25,35,4.4,1
+SIM-00872,Swiggy,2025-08-25,Bengaluru,20,21,Fast Food,19,UPI,402.21,28.9,25,40,3.7,0
+SIM-00873,Swiggy,2025-05-27,Hyderabad,54,25,Desserts,17,Card,413.29,1.04,0,24,3.9,0
+SIM-00874,Swiggy,2025-05-05,Bengaluru,32,6,Desserts,22,UPI,354.17,2.75,40,37,3.6,0
+SIM-00875,Zomato,2025-09-12,Mumbai,20,13,Desserts,19,UPI,468.59,81.71,25,38,4.2,0
+SIM-00876,Zomato,2025-05-29,Mumbai,47,3,Biryani,20,Card,147.79,15.92,30,37,3.1,0
+SIM-00877,Zomato,2025-06-19,Chennai,25,24,Fast Food,23,UPI,310.43,10.23,25,30,5.0,0
+SIM-00878,Zomato,2025-06-10,Bengaluru,25,15,Fast Food,14,Card,378.01,29.81,30,47,3.8,1
+SIM-00879,Zomato,2025-04-05,Kochi,60,22,Chinese,17,Cash,291.58,10.6,30,54,3.2,0
+SIM-00880,Zomato,2025-02-15,Mumbai,27,19,North Indian,9,UPI,664.38,16.5,40,26,4.9,0
+SIM-00881,Swiggy,2025-10-29,Mumbai,41,9,Desserts,19,Cash,422.83,25.7,15,40,2.8,0
+SIM-00882,Zomato,2025-02-03,Chennai,26,4,North Indian,14,UPI,446.52,53.98,15,12,3.8,1
+SIM-00883,Swiggy,2025-04-29,Chennai,23,34,South Indian,21,UPI,347.52,16.06,30,40,3.4,0
+SIM-00884,Swiggy,2025-09-01,Hyderabad,18,10,North Indian,13,UPI,417.63,31.58,25,17,5.0,0
+SIM-00885,Zomato,2025-02-17,Hyderabad,18,3,South Indian,21,Cash,237.71,24.99,25,31,3.8,0
+SIM-00886,Zomato,2025-08-28,Kochi,38,10,Desserts,16,Card,394.53,36.46,30,24,2.8,0
+SIM-00887,Swiggy,2025-09-25,Hyderabad,36,31,Desserts,18,UPI,279.45,7.91,25,32,3.8,0
+SIM-00888,Swiggy,2025-08-30,Mumbai,19,9,Chinese,18,Wallet,378.39,3.24,30,42,4.1,0
+SIM-00889,Swiggy,2025-04-22,Hyderabad,33,34,North Indian,21,UPI,100.0,0.78,20,17,4.7,0
+SIM-00890,Swiggy,2025-01-08,Chennai,29,16,Chinese,20,Cash,250.8,19.32,30,31,5.0,0
+SIM-00891,Swiggy,2025-11-20,Chennai,42,30,Chinese,18,Card,639.59,101.14,0,29,5.0,0
+SIM-00892,Zomato,2025-04-30,Bengaluru,60,22,Biryani,22,Wallet,544.56,15.72,25,50,3.9,0
+SIM-00893,Zomato,2025-10-21,Hyderabad,47,1,Fast Food,20,Wallet,617.86,106.97,40,40,3.2,0
+SIM-00894,Zomato,2025-03-14,Bengaluru,57,17,Fast Food,15,Wallet,628.16,98.9,15,25,5.0,0
+SIM-00895,Zomato,2025-03-01,Bengaluru,26,14,Fast Food,23,UPI,520.95,0.45,20,32,4.0,0
+SIM-00896,Zomato,2025-10-12,Bengaluru,27,7,Healthy,18,Cash,352.07,2.07,20,50,3.4,0
+SIM-00897,Zomato,2025-12-10,Bengaluru,50,19,Biryani,9,Cash,264.41,11.35,25,42,3.5,1
+SIM-00898,Swiggy,2025-11-11,Bengaluru,31,3,Fast Food,20,Card,592.01,7.31,20,26,3.4,0
+SIM-00899,Swiggy,2025-10-02,Kochi,54,24,Fast Food,12,UPI,429.69,50.23,0,32,3.9,0
+SIM-00900,Zomato,2025-04-01,Hyderabad,37,28,North Indian,15,Wallet,794.1,6.92,40,34,4.0,0
+SIM-00901,Swiggy,2025-11-30,Chennai,26,3,Healthy,22,UPI,365.24,64.49,15,29,4.7,0
+SIM-00902,Swiggy,2025-09-01,Mumbai,54,16,Chinese,12,UPI,715.93,77.64,25,19,3.9,1
+SIM-00903,Swiggy,2025-03-04,Kochi,41,22,South Indian,22,Card,396.48,63.5,25,28,3.4,0
+SIM-00904,Zomato,2025-02-17,Hyderabad,52,2,Healthy,23,UPI,620.41,102.46,0,49,2.8,0
+SIM-00905,Swiggy,2025-11-14,Kochi,37,13,Desserts,21,Card,674.5,75.2,0,31,4.3,0
+SIM-00906,Zomato,2025-04-11,Chennai,23,9,North Indian,21,UPI,266.56,54.27,40,35,3.8,0
+SIM-00907,Swiggy,2025-10-07,Chennai,47,1,North Indian,21,Card,347.25,75.65,30,35,3.4,0
+SIM-00908,Swiggy,2025-02-20,Chennai,23,28,North Indian,23,Cash,265.05,20.95,0,54,3.5,0
+SIM-00909,Swiggy,2025-04-13,Hyderabad,46,15,Fast Food,18,UPI,235.51,6.52,30,34,4.5,0
+SIM-00910,Swiggy,2025-04-14,Mumbai,35,26,North Indian,13,Card,520.06,41.56,25,44,4.7,1
+SIM-00911,Zomato,2025-04-13,Bengaluru,52,20,Healthy,20,UPI,390.51,19.19,0,31,3.7,0
+SIM-00912,Swiggy,2025-09-04,Mumbai,55,30,Healthy,20,Cash,427.85,49.98,30,32,4.3,0
+SIM-00913,Swiggy,2025-11-30,Kochi,35,34,Fast Food,13,Wallet,503.44,41.91,25,34,4.8,0
+SIM-00914,Zomato,2025-11-29,Bengaluru,55,21,Fast Food,21,UPI,141.39,14.94,15,29,3.7,0
+SIM-00915,Zomato,2025-09-28,Bengaluru,22,12,South Indian,8,Card,613.01,102.93,40,34,4.2,0
+SIM-00916,Swiggy,2025-03-15,Mumbai,22,14,North Indian,23,UPI,367.64,22.16,20,42,3.8,0
+SIM-00917,Zomato,2025-12-17,Kochi,60,28,Biryani,16,Card,499.86,59.11,20,29,3.3,0
+SIM-00918,Zomato,2025-07-17,Bengaluru,42,14,North Indian,9,Card,513.11,37.83,15,36,3.9,0
+SIM-00919,Swiggy,2025-07-19,Chennai,37,18,North Indian,11,UPI,625.62,108.04,30,40,3.8,0
+SIM-00920,Zomato,2025-09-14,Mumbai,24,6,Chinese,15,Card,404.27,56.88,30,29,4.6,0
+SIM-00921,Zomato,2025-10-08,Chennai,30,34,North Indian,17,UPI,101.45,0.19,40,46,3.0,0
+SIM-00922,Zomato,2025-12-14,Mumbai,47,22,Chinese,9,UPI,428.57,62.23,15,37,3.8,0
+SIM-00923,Swiggy,2025-08-01,Hyderabad,53,11,Desserts,17,Cash,450.11,16.85,30,33,5.0,0
+SIM-00924,Swiggy,2025-08-11,Hyderabad,57,20,Biryani,14,UPI,264.86,42.21,25,16,5.0,0
+SIM-00925,Swiggy,2025-09-30,Hyderabad,35,14,Fast Food,19,Card,442.12,55.18,20,31,5.0,0
+SIM-00926,Zomato,2025-04-04,Kochi,37,5,Biryani,19,UPI,365.85,32.31,0,39,3.0,0
+SIM-00927,Zomato,2025-04-23,Chennai,25,30,Chinese,18,Cash,218.59,33.38,30,52,4.1,0
+SIM-00928,Swiggy,2025-08-17,Chennai,21,30,Biryani,18,Card,520.72,98.13,15,39,3.5,0
+SIM-00929,Swiggy,2025-01-24,Bengaluru,36,29,Fast Food,10,UPI,335.44,57.47,25,44,4.0,0
+SIM-00930,Zomato,2025-04-27,Kochi,42,12,South Indian,8,UPI,359.04,43.08,25,25,3.7,0
+SIM-00931,Zomato,2025-09-20,Kochi,22,8,Healthy,14,UPI,350.61,55.74,0,35,2.7,0
+SIM-00932,Zomato,2025-12-23,Hyderabad,35,1,South Indian,22,Wallet,605.32,55.12,40,47,3.6,1
+SIM-00933,Swiggy,2025-07-09,Hyderabad,45,25,North Indian,23,UPI,413.86,71.84,30,26,4.7,0
+SIM-00934,Zomato,2025-05-26,Bengaluru,52,11,South Indian,23,UPI,431.86,78.77,25,45,4.0,0
+SIM-00935,Swiggy,2025-06-10,Hyderabad,58,31,Chinese,20,Cash,353.9,10.69,30,41,4.1,0
+SIM-00936,Zomato,2025-09-08,Hyderabad,32,30,Chinese,20,UPI,489.43,25.63,25,38,3.9,0
+SIM-00937,Swiggy,2025-07-18,Mumbai,34,4,Fast Food,18,UPI,622.4,36.97,30,31,4.5,0
+SIM-00938,Swiggy,2025-01-09,Mumbai,55,32,Biryani,22,UPI,517.18,18.9,0,25,4.5,0
+SIM-00939,Swiggy,2025-07-16,Mumbai,47,4,South Indian,22,UPI,523.03,45.17,20,50,3.6,0
+SIM-00940,Zomato,2025-05-27,Kochi,29,17,Fast Food,22,Card,510.93,21.7,20,42,3.9,0
+SIM-00941,Zomato,2025-09-13,Hyderabad,47,16,Chinese,23,Cash,212.96,27.9,20,39,4.9,0
+SIM-00942,Swiggy,2025-11-16,Bengaluru,24,33,Biryani,19,Wallet,288.58,6.45,20,30,4.3,1
+SIM-00943,Zomato,2025-12-18,Chennai,37,23,North Indian,22,Cash,389.25,23.11,0,36,3.8,0
+SIM-00944,Swiggy,2025-08-11,Hyderabad,31,30,North Indian,22,UPI,311.12,45.55,40,35,3.9,0
+SIM-00945,Swiggy,2025-05-13,Hyderabad,60,20,Fast Food,18,UPI,260.32,22.82,0,38,3.7,0
+SIM-00946,Swiggy,2025-06-12,Chennai,19,28,Desserts,23,Card,139.17,12.9,0,41,3.5,0
+SIM-00947,Zomato,2025-03-06,Mumbai,54,29,Biryani,11,Wallet,218.02,38.27,20,29,4.3,0
+SIM-00948,Swiggy,2025-12-08,Kochi,30,30,Fast Food,23,Card,381.52,82.63,25,21,3.9,1
+SIM-00949,Zomato,2025-11-06,Kochi,19,14,Biryani,22,UPI,409.59,50.92,0,37,3.7,0
+SIM-00950,Swiggy,2025-11-08,Kochi,46,13,Chinese,11,Card,301.04,5.24,25,18,3.7,0
+SIM-00951,Swiggy,2025-04-30,Mumbai,47,34,North Indian,21,Cash,431.84,9.78,30,31,4.3,0
+SIM-00952,Swiggy,2025-04-28,Chennai,24,26,North Indian,9,Wallet,354.92,75.62,0,29,4.6,0
+SIM-00953,Zomato,2025-11-09,Chennai,19,32,North Indian,22,Cash,583.59,87.21,40,40,3.7,0
+SIM-00954,Swiggy,2025-07-18,Hyderabad,22,20,Chinese,22,UPI,395.76,65.52,20,52,2.5,0
+SIM-00955,Zomato,2025-09-15,Chennai,35,32,Fast Food,21,UPI,524.45,77.97,25,18,4.6,0
+SIM-00956,Zomato,2025-06-28,Chennai,23,25,Chinese,22,UPI,450.48,17.8,0,56,3.9,0
+SIM-00957,Swiggy,2025-06-11,Kochi,48,25,Fast Food,11,UPI,209.69,20.68,30,32,3.6,1
+SIM-00958,Zomato,2025-08-19,Kochi,21,6,Fast Food,17,Wallet,406.4,71.35,30,39,4.3,0
+SIM-00959,Zomato,2025-10-24,Mumbai,51,19,Desserts,19,UPI,234.66,44.73,0,23,3.3,0
+SIM-00960,Swiggy,2025-05-02,Chennai,55,25,Desserts,9,UPI,403.78,21.08,0,43,4.5,0
+SIM-00961,Swiggy,2025-10-23,Kochi,48,26,Chinese,19,UPI,308.23,40.41,20,34,4.2,0
+SIM-00962,Swiggy,2025-03-31,Bengaluru,58,33,Chinese,16,Card,477.29,16.5,0,33,2.7,0
+SIM-00963,Zomato,2025-05-28,Bengaluru,58,11,Fast Food,19,Card,218.65,46.1,40,19,4.3,0
+SIM-00964,Swiggy,2025-11-30,Bengaluru,20,10,Fast Food,19,UPI,422.21,23.43,25,35,3.5,0
+SIM-00965,Zomato,2025-12-15,Bengaluru,32,33,Chinese,23,Cash,505.86,80.87,25,44,3.4,0
+SIM-00966,Zomato,2025-12-04,Hyderabad,50,34,Chinese,16,UPI,556.14,28.28,40,34,3.7,0
+SIM-00967,Zomato,2025-04-26,Kochi,32,6,Desserts,23,UPI,305.37,41.39,30,47,3.7,0
+SIM-00968,Swiggy,2025-11-04,Bengaluru,49,13,Desserts,19,UPI,422.66,61.3,30,44,3.5,0
+SIM-00969,Zomato,2025-12-08,Chennai,51,33,North Indian,18,Card,447.62,32.34,20,30,3.0,0
+SIM-00970,Swiggy,2025-12-24,Chennai,60,6,Fast Food,20,Card,652.07,117.47,20,48,4.6,0
+SIM-00971,Swiggy,2025-01-08,Mumbai,32,27,Biryani,19,Cash,197.8,38.53,20,34,4.0,0
+SIM-00972,Swiggy,2025-09-29,Mumbai,32,3,North Indian,16,UPI,283.33,53.3,20,34,3.7,0
+SIM-00973,Swiggy,2025-12-30,Bengaluru,19,6,Biryani,20,Wallet,840.67,61.18,20,35,3.1,0
+SIM-00974,Swiggy,2025-10-07,Chennai,30,27,South Indian,13,Card,379.04,62.07,0,35,4.3,0
+SIM-00975,Swiggy,2025-03-27,Kochi,30,21,Fast Food,18,UPI,136.35,16.78,20,12,3.4,0
+SIM-00976,Swiggy,2025-10-06,Hyderabad,37,19,Chinese,20,UPI,332.62,43.37,20,32,4.3,0
+SIM-00977,Swiggy,2025-02-08,Kochi,36,29,North Indian,19,UPI,100.0,10.5,20,22,3.8,0
+SIM-00978,Zomato,2025-06-25,Kochi,54,10,Biryani,22,Cash,456.14,60.24,0,51,3.5,0
+SIM-00979,Swiggy,2025-08-17,Hyderabad,51,17,Fast Food,16,UPI,541.47,16.16,20,48,3.1,0
+SIM-00980,Zomato,2025-06-16,Kochi,49,21,Healthy,23,UPI,283.25,25.48,25,44,3.4,0
+SIM-00981,Zomato,2025-09-13,Chennai,18,25,South Indian,22,Card,349.39,13.66,30,34,4.2,1
+SIM-00982,Zomato,2025-03-29,Kochi,38,11,Biryani,23,Cash,558.55,34.42,30,27,4.4,0
+SIM-00983,Zomato,2025-08-10,Hyderabad,49,22,Healthy,22,Card,157.47,4.43,15,30,3.7,0
+SIM-00984,Zomato,2025-08-24,Hyderabad,28,15,Fast Food,12,Cash,221.76,10.37,0,53,3.7,0
+SIM-00985,Zomato,2025-08-20,Chennai,36,18,South Indian,20,UPI,385.78,66.36,20,30,4.8,0
+SIM-00986,Zomato,2025-04-16,Mumbai,49,30,Desserts,13,Cash,307.15,37.15,0,15,3.1,0
+SIM-00987,Zomato,2025-04-22,Chennai,52,13,Fast Food,22,UPI,375.92,1.96,20,45,3.8,0
+SIM-00988,Swiggy,2025-04-05,Kochi,54,23,Healthy,21,UPI,230.44,39.98,40,48,3.2,0
+SIM-00989,Swiggy,2025-06-18,Kochi,36,32,Chinese,16,Wallet,452.15,90.47,15,49,3.1,0
+SIM-00990,Zomato,2025-08-02,Bengaluru,35,26,South Indian,23,UPI,397.62,77.02,20,45,4.0,0
+SIM-00991,Swiggy,2025-05-13,Bengaluru,34,34,North Indian,11,UPI,502.38,90.96,30,45,3.4,0
+SIM-00992,Zomato,2025-05-30,Bengaluru,46,20,Desserts,20,Card,450.06,98.24,25,36,3.0,0
+SIM-00993,Swiggy,2025-04-15,Bengaluru,36,9,Healthy,21,UPI,451.0,58.18,0,15,5.0,0
+SIM-00994,Swiggy,2025-03-21,Chennai,35,34,North Indian,9,UPI,203.05,43.0,0,34,4.8,0
+SIM-00995,Zomato,2025-08-28,Kochi,25,22,Biryani,21,Card,493.89,103.1,40,42,2.5,0
+SIM-00996,Zomato,2025-10-25,Hyderabad,38,8,Healthy,22,Cash,370.37,25.52,0,35,2.8,0
+SIM-00997,Zomato,2025-04-17,Bengaluru,28,11,North Indian,10,Cash,395.01,75.03,25,34,4.6,0
+SIM-00998,Swiggy,2025-11-11,Hyderabad,40,9,North Indian,20,UPI,577.24,100.64,30,25,4.0,0
+SIM-00999,Zomato,2025-07-28,Chennai,56,29,Desserts,16,Card,312.08,53.26,15,27,5.0,0
+SIM-01000,Zomato,2025-03-03,Mumbai,51,3,Desserts,21,Cash,622.68,122.78,30,53,4.2,1
+SIM-01001,Zomato,2025-05-14,Chennai,38,25,North Indian,11,UPI,636.67,53.81,0,53,4.0,0
+SIM-01002,Zomato,2025-01-03,Bengaluru,60,19,Biryani,23,UPI,532.92,46.9,20,36,3.1,0
+SIM-01003,Zomato,2025-01-15,Chennai,60,2,Fast Food,23,UPI,272.91,38.43,20,39,4.1,0
+SIM-01004,Zomato,2025-05-03,Hyderabad,37,21,Biryani,14,Card,100.0,16.23,40,27,3.4,0
+SIM-01005,Swiggy,2025-06-15,Chennai,50,26,Biryani,18,UPI,581.83,112.61,15,40,4.6,0
+SIM-01006,Zomato,2025-10-19,Chennai,32,25,Biryani,21,Card,436.71,84.15,0,52,4.1,0
+SIM-01007,Zomato,2025-02-19,Chennai,55,18,Fast Food,21,Wallet,308.22,48.91,40,22,3.7,0
+SIM-01008,Zomato,2025-11-03,Bengaluru,34,11,South Indian,19,UPI,596.03,125.47,0,40,4.3,0
+SIM-01009,Zomato,2025-03-27,Bengaluru,29,5,Fast Food,13,Card,290.77,11.43,40,41,5.0,0
+SIM-01010,Zomato,2025-02-20,Mumbai,23,0,North Indian,11,UPI,356.38,74.51,25,41,3.7,0
+SIM-01011,Swiggy,2025-09-13,Hyderabad,54,12,Desserts,23,UPI,498.73,7.04,25,49,4.2,0
+SIM-01012,Zomato,2025-10-10,Kochi,30,22,North Indian,20,Cash,252.96,30.92,30,54,3.5,0
+SIM-01013,Swiggy,2025-08-09,Mumbai,52,1,Fast Food,22,UPI,403.58,8.01,30,32,4.3,0
+SIM-01014,Swiggy,2025-02-12,Hyderabad,21,34,North Indian,20,Wallet,583.37,72.9,0,40,2.8,0
+SIM-01015,Zomato,2025-02-12,Kochi,39,20,South Indian,23,Card,451.67,38.76,40,37,3.8,0
+SIM-01016,Zomato,2025-05-23,Hyderabad,36,10,South Indian,10,UPI,607.11,10.9,40,30,4.2,0
+SIM-01017,Swiggy,2025-06-14,Chennai,36,33,Desserts,11,UPI,590.04,84.13,40,36,5.0,0
+SIM-01018,Swiggy,2025-12-31,Mumbai,25,6,Biryani,23,UPI,421.16,67.75,25,40,2.6,0
+SIM-01019,Swiggy,2025-04-15,Chennai,21,33,North Indian,23,Cash,100.0,3.83,25,36,3.6,0
+SIM-01020,Swiggy,2025-03-12,Chennai,32,9,Biryani,18,Card,254.13,38.82,25,26,5.0,0
+SIM-01021,Swiggy,2025-12-12,Bengaluru,38,13,Biryani,18,UPI,534.5,21.05,0,30,4.0,0
+SIM-01022,Swiggy,2025-02-26,Bengaluru,52,14,Chinese,19,Card,187.46,5.67,25,30,4.1,0
+SIM-01023,Zomato,2025-01-10,Hyderabad,37,34,Desserts,19,Card,371.0,12.03,25,28,3.7,0
+SIM-01024,Zomato,2025-06-04,Mumbai,28,8,Chinese,14,Cash,470.77,62.05,25,39,3.2,0
+SIM-01025,Zomato,2025-05-27,Mumbai,29,34,North Indian,23,UPI,640.44,109.73,20,40,2.6,0
+SIM-01026,Swiggy,2025-08-15,Hyderabad,44,12,Fast Food,16,UPI,333.75,43.83,25,43,3.4,0
+SIM-01027,Swiggy,2025-11-17,Hyderabad,36,9,North Indian,21,UPI,323.48,57.6,25,26,3.6,0
+SIM-01028,Swiggy,2025-12-07,Chennai,56,22,Biryani,10,UPI,412.13,53.63,20,29,4.3,0
+SIM-01029,Zomato,2025-04-16,Bengaluru,36,24,Healthy,9,UPI,472.64,82.91,40,50,3.3,0
+SIM-01030,Swiggy,2025-12-24,Hyderabad,42,12,Biryani,21,UPI,396.86,85.26,30,33,3.9,0
+SIM-01031,Swiggy,2025-08-19,Bengaluru,20,4,Fast Food,18,UPI,577.39,49.66,0,34,3.9,0
+SIM-01032,Swiggy,2025-01-26,Bengaluru,26,13,Fast Food,21,UPI,300.13,9.9,0,32,4.2,0
+SIM-01033,Zomato,2025-12-09,Mumbai,54,18,Healthy,11,UPI,438.02,13.05,30,46,3.5,1
+SIM-01034,Swiggy,2025-02-20,Chennai,32,1,South Indian,23,Wallet,486.78,63.98,20,45,3.1,0
+SIM-01035,Swiggy,2025-08-03,Bengaluru,36,2,North Indian,22,Card,359.97,43.33,30,44,3.9,0
+SIM-01036,Zomato,2025-10-16,Mumbai,43,32,Fast Food,22,UPI,545.96,22.13,0,36,4.5,0
+SIM-01037,Zomato,2025-04-02,Mumbai,20,1,Chinese,12,UPI,442.34,85.84,0,28,4.3,1
+SIM-01038,Swiggy,2025-04-09,Bengaluru,39,14,Chinese,18,UPI,538.33,113.31,20,51,3.4,0
+SIM-01039,Swiggy,2025-06-23,Chennai,32,26,North Indian,19,Cash,449.12,25.02,30,42,3.7,0
+SIM-01040,Zomato,2025-11-19,Chennai,24,11,Fast Food,20,Card,476.46,21.69,40,32,2.9,0
+SIM-01041,Zomato,2025-03-23,Hyderabad,35,17,South Indian,17,UPI,325.14,15.3,40,49,3.7,0
+SIM-01042,Zomato,2025-08-31,Mumbai,37,3,South Indian,10,Wallet,325.38,27.73,25,31,3.9,0
+SIM-01043,Swiggy,2025-06-15,Chennai,26,27,North Indian,19,Cash,603.66,113.31,30,47,3.2,0
+SIM-01044,Swiggy,2025-02-10,Hyderabad,41,22,Chinese,16,Cash,515.33,67.57,0,47,3.3,0
+SIM-01045,Zomato,2025-09-17,Chennai,50,29,Biryani,19,UPI,266.56,3.96,25,28,3.9,0
+SIM-01046,Swiggy,2025-10-31,Mumbai,29,30,Chinese,14,UPI,447.13,46.53,40,39,4.4,0
+SIM-01047,Swiggy,2025-07-30,Chennai,59,12,Desserts,16,Card,100.0,1.99,20,41,4.5,0
+SIM-01048,Zomato,2025-03-06,Bengaluru,44,1,Biryani,21,UPI,333.91,29.84,40,60,3.2,0
+SIM-01049,Zomato,2025-02-26,Chennai,51,12,Chinese,19,Card,564.15,50.08,15,29,3.9,0
+SIM-01050,Swiggy,2025-06-04,Mumbai,21,5,Biryani,18,Cash,401.23,57.23,0,47,3.5,1
+SIM-01051,Zomato,2025-07-04,Hyderabad,51,18,Desserts,20,UPI,437.69,52.91,25,36,4.3,0
+SIM-01052,Swiggy,2025-07-21,Kochi,32,5,Fast Food,22,UPI,100.0,19.24,40,23,4.3,0
+SIM-01053,Zomato,2025-03-30,Kochi,48,32,North Indian,19,UPI,361.16,1.29,20,35,3.9,0
+SIM-01054,Zomato,2025-07-02,Chennai,52,21,North Indian,21,UPI,470.74,80.16,30,36,4.1,0
+SIM-01055,Swiggy,2025-04-18,Mumbai,28,8,Healthy,23,Card,489.79,2.44,0,24,3.8,0
+SIM-01056,Zomato,2025-09-08,Chennai,29,32,Biryani,20,Cash,564.35,37.78,30,39,4.7,0
+SIM-01057,Swiggy,2025-10-18,Chennai,20,26,Healthy,23,UPI,388.46,75.18,25,43,3.8,0
+SIM-01058,Zomato,2025-08-27,Hyderabad,44,15,Biryani,22,Card,395.15,60.02,0,38,3.2,0
+SIM-01059,Swiggy,2025-01-01,Chennai,51,5,North Indian,9,UPI,220.18,8.33,30,29,4.1,0
+SIM-01060,Swiggy,2025-12-29,Mumbai,35,12,Biryani,19,Card,389.32,42.04,30,33,5.0,0
+SIM-01061,Zomato,2025-01-09,Hyderabad,24,20,Fast Food,21,UPI,230.76,36.65,25,36,3.5,0
+SIM-01062,Zomato,2025-12-31,Hyderabad,31,26,Biryani,23,Card,142.82,29.45,15,38,4.4,0
+SIM-01063,Swiggy,2025-01-12,Hyderabad,35,9,North Indian,20,Card,257.22,35.9,0,44,3.4,1
+SIM-01064,Zomato,2025-07-08,Hyderabad,57,25,South Indian,11,UPI,646.3,3.51,40,38,3.3,0
+SIM-01065,Zomato,2025-02-08,Kochi,23,9,Biryani,20,Card,379.42,41.71,25,23,4.6,0
+SIM-01066,Swiggy,2025-02-04,Chennai,32,8,Biryani,12,Cash,452.98,15.24,30,29,3.6,0
+SIM-01067,Zomato,2025-09-07,Kochi,45,15,Fast Food,22,UPI,342.98,3.61,30,37,4.3,0
+SIM-01068,Zomato,2025-09-23,Chennai,28,5,South Indian,20,Card,151.42,19.94,30,46,4.0,0
+SIM-01069,Swiggy,2025-02-13,Kochi,56,14,Chinese,21,Wallet,560.42,95.79,0,46,3.2,0
+SIM-01070,Swiggy,2025-12-23,Chennai,57,12,Healthy,22,Cash,100.0,0.79,25,50,3.8,0
+SIM-01071,Zomato,2025-04-27,Bengaluru,34,9,Chinese,21,UPI,336.78,58.06,30,37,3.4,0
+SIM-01072,Swiggy,2025-04-27,Kochi,50,27,Fast Food,21,Card,411.81,64.0,0,41,4.0,0
+SIM-01073,Zomato,2025-04-19,Kochi,50,11,Fast Food,22,Wallet,454.57,75.2,0,23,5.0,0
+SIM-01074,Zomato,2025-06-18,Chennai,47,24,Chinese,22,Card,311.03,16.75,25,40,3.6,0
+SIM-01075,Swiggy,2025-03-06,Kochi,26,25,Fast Food,22,UPI,144.31,12.5,40,24,4.5,0
+SIM-01076,Swiggy,2025-06-05,Mumbai,20,23,Chinese,9,UPI,299.84,7.9,30,33,4.2,0
+SIM-01077,Zomato,2025-03-18,Hyderabad,32,9,Biryani,20,Cash,307.69,16.17,0,63,3.8,0
+SIM-01078,Swiggy,2025-01-19,Hyderabad,23,29,Biryani,15,UPI,304.04,20.25,40,37,3.7,0
+SIM-01079,Swiggy,2025-05-15,Kochi,30,8,Healthy,22,UPI,565.51,39.74,0,26,3.6,0
+SIM-01080,Zomato,2025-09-03,Hyderabad,45,9,Fast Food,21,UPI,237.96,9.16,15,40,4.0,0
+SIM-01081,Zomato,2025-10-06,Hyderabad,43,30,Fast Food,19,Cash,465.15,19.31,40,31,4.0,0
+SIM-01082,Zomato,2025-05-09,Bengaluru,27,11,Desserts,14,UPI,443.74,88.0,30,27,3.6,0
+SIM-01083,Zomato,2025-04-29,Kochi,18,24,Biryani,18,Cash,564.07,97.28,40,55,4.5,0
+SIM-01084,Zomato,2025-10-15,Chennai,27,1,Fast Food,21,Card,400.03,30.32,30,46,3.9,0
+SIM-01085,Swiggy,2025-09-06,Hyderabad,37,21,Desserts,14,Wallet,538.67,112.3,25,37,3.7,0
+SIM-01086,Zomato,2025-10-31,Kochi,51,30,Biryani,11,Cash,394.17,20.72,20,32,5.0,0
+SIM-01087,Zomato,2025-11-27,Kochi,33,24,Desserts,23,UPI,485.16,43.42,20,33,3.0,0
+SIM-01088,Zomato,2025-10-27,Bengaluru,30,20,Biryani,22,Card,194.56,34.82,40,50,4.6,0
+SIM-01089,Zomato,2025-12-08,Chennai,41,29,South Indian,14,UPI,100.0,9.74,40,39,3.2,0
+SIM-01090,Swiggy,2025-06-02,Chennai,21,10,Fast Food,17,Wallet,476.63,24.6,20,12,4.3,0
+SIM-01091,Zomato,2025-05-25,Chennai,27,13,Fast Food,23,UPI,484.68,39.3,20,58,3.4,0
+SIM-01092,Swiggy,2025-04-28,Bengaluru,19,2,North Indian,21,Card,491.33,54.12,20,36,3.2,0
+SIM-01093,Zomato,2025-03-27,Kochi,40,24,Biryani,21,Cash,341.26,46.6,20,39,4.7,0
+SIM-01094,Swiggy,2025-10-01,Kochi,37,25,Fast Food,18,UPI,643.46,57.42,40,44,5.0,0
+SIM-01095,Swiggy,2025-09-18,Kochi,43,26,North Indian,17,Cash,351.02,33.31,0,38,3.7,1
+SIM-01096,Swiggy,2025-10-20,Hyderabad,44,26,Biryani,9,UPI,483.13,28.05,20,41,4.0,0
+SIM-01097,Zomato,2025-03-03,Hyderabad,34,4,Desserts,22,UPI,509.2,59.97,40,32,4.2,0
+SIM-01098,Zomato,2025-06-29,Chennai,55,23,Biryani,9,UPI,677.81,32.72,25,25,5.0,0
+SIM-01099,Swiggy,2025-03-23,Kochi,57,26,Chinese,8,UPI,372.45,71.08,20,37,2.4,0
+SIM-01100,Swiggy,2025-11-22,Chennai,22,7,Biryani,22,Card,322.02,52.95,20,47,4.0,0
+SIM-01101,Swiggy,2025-04-08,Mumbai,57,16,Chinese,23,Wallet,195.28,17.63,0,28,3.7,0
+SIM-01102,Swiggy,2025-02-22,Bengaluru,26,31,Fast Food,22,UPI,652.86,107.32,15,27,2.7,0
+SIM-01103,Zomato,2025-07-28,Chennai,28,14,North Indian,20,Card,483.21,0.74,0,47,3.6,0
+SIM-01104,Swiggy,2025-11-17,Chennai,40,26,Desserts,20,Cash,487.96,36.98,0,30,5.0,0
+SIM-01105,Swiggy,2025-12-01,Bengaluru,19,18,Desserts,19,Cash,887.51,85.97,0,30,3.8,0
+SIM-01106,Swiggy,2025-02-05,Chennai,33,23,Fast Food,18,UPI,468.76,48.45,20,31,4.7,1
+SIM-01107,Swiggy,2025-04-29,Chennai,26,21,Fast Food,20,Wallet,224.65,37.0,0,33,5.0,0
+SIM-01108,Zomato,2025-02-26,Chennai,38,22,Biryani,19,UPI,390.61,82.74,40,22,4.2,0
+SIM-01109,Zomato,2025-04-23,Hyderabad,53,27,Desserts,21,Card,273.78,22.89,0,31,4.3,0
+SIM-01110,Swiggy,2025-07-14,Chennai,57,31,South Indian,23,Card,360.62,27.82,20,36,2.7,0
+SIM-01111,Zomato,2025-04-13,Kochi,27,10,Healthy,23,Cash,359.61,48.3,40,38,3.3,0
+SIM-01112,Swiggy,2025-01-25,Kochi,41,32,Desserts,10,UPI,331.95,20.54,0,44,4.4,0
+SIM-01113,Swiggy,2025-07-06,Chennai,38,21,Healthy,19,UPI,211.01,6.56,25,51,3.8,0
+SIM-01114,Swiggy,2025-01-20,Mumbai,35,20,Healthy,13,Cash,658.88,139.38,30,48,4.0,0
+SIM-01115,Swiggy,2025-03-24,Kochi,45,11,Biryani,18,UPI,464.83,82.78,25,42,3.9,0
+SIM-01116,Swiggy,2025-01-01,Kochi,60,14,Biryani,17,UPI,386.18,81.43,15,33,5.0,0
+SIM-01117,Zomato,2025-02-01,Hyderabad,35,22,Fast Food,13,Card,533.65,25.57,30,30,3.9,0
+SIM-01118,Zomato,2025-06-09,Chennai,20,12,South Indian,22,Card,490.66,1.92,30,36,4.8,0
+SIM-01119,Zomato,2025-11-07,Bengaluru,57,10,Fast Food,20,UPI,461.35,44.38,20,41,3.9,0
+SIM-01120,Swiggy,2025-10-10,Bengaluru,58,28,Biryani,23,UPI,522.75,107.37,0,41,4.9,0
+SIM-01121,Swiggy,2025-02-06,Hyderabad,31,14,Fast Food,9,Wallet,440.09,13.39,0,40,3.0,0
+SIM-01122,Swiggy,2025-01-13,Chennai,39,22,Biryani,10,UPI,520.53,13.42,30,33,4.3,0
+SIM-01123,Swiggy,2025-05-04,Hyderabad,55,1,North Indian,19,UPI,532.97,8.08,20,41,3.5,0
+SIM-01124,Swiggy,2025-08-27,Bengaluru,39,2,Chinese,10,UPI,444.41,74.8,0,45,3.9,0
+SIM-01125,Zomato,2025-09-30,Chennai,38,29,Fast Food,16,UPI,386.94,66.9,25,44,4.6,0
+SIM-01126,Zomato,2025-10-28,Mumbai,57,4,Chinese,23,Wallet,649.56,99.37,40,36,4.0,0
+SIM-01127,Zomato,2025-05-05,Bengaluru,53,27,North Indian,14,UPI,348.31,4.08,0,28,5.0,0
+SIM-01128,Zomato,2025-03-03,Bengaluru,39,31,North Indian,14,UPI,478.7,76.17,0,28,3.8,0
+SIM-01129,Zomato,2025-01-10,Kochi,24,16,Biryani,20,UPI,482.09,47.58,20,30,3.7,0
+SIM-01130,Zomato,2025-02-23,Hyderabad,36,30,Fast Food,20,UPI,328.57,11.41,30,38,3.8,0
+SIM-01131,Swiggy,2025-01-24,Kochi,47,14,North Indian,21,UPI,298.83,19.4,25,39,3.8,0
+SIM-01132,Zomato,2025-11-11,Bengaluru,29,33,North Indian,19,Wallet,366.92,40.45,40,23,4.1,0
+SIM-01133,Zomato,2025-04-08,Hyderabad,41,8,Fast Food,22,Card,346.17,25.11,0,31,3.6,0
+SIM-01134,Zomato,2025-10-28,Kochi,46,14,South Indian,12,UPI,201.28,42.94,20,38,4.6,1
+SIM-01135,Zomato,2025-07-21,Mumbai,21,13,Desserts,19,UPI,322.28,33.66,20,28,4.0,0
+SIM-01136,Swiggy,2025-07-16,Chennai,42,27,Biryani,21,UPI,459.93,37.66,20,38,4.7,0
+SIM-01137,Zomato,2025-06-15,Bengaluru,49,1,South Indian,22,UPI,609.89,90.32,25,33,4.2,0
+SIM-01138,Swiggy,2025-10-27,Chennai,27,28,Fast Food,19,Card,503.16,72.01,30,27,4.6,0
+SIM-01139,Zomato,2025-01-16,Hyderabad,41,0,North Indian,20,UPI,100.0,0.05,20,36,4.2,0
+SIM-01140,Zomato,2025-02-03,Chennai,48,11,South Indian,10,Cash,516.2,70.24,30,40,3.3,1
+SIM-01141,Zomato,2025-06-04,Mumbai,19,20,Biryani,13,Cash,336.28,18.03,0,28,4.4,0
+SIM-01142,Swiggy,2025-05-24,Mumbai,45,5,Fast Food,10,UPI,487.96,40.28,25,32,5.0,0
+SIM-01143,Zomato,2025-07-19,Bengaluru,29,17,Biryani,22,Wallet,417.88,64.94,20,40,4.0,0
+SIM-01144,Zomato,2025-09-27,Hyderabad,35,34,South Indian,17,UPI,391.1,47.96,25,29,4.8,0
+SIM-01145,Swiggy,2025-08-03,Bengaluru,45,28,Chinese,21,UPI,404.66,32.82,0,19,4.7,1
+SIM-01146,Swiggy,2025-04-04,Mumbai,18,1,Fast Food,10,Cash,416.64,15.34,40,20,4.4,0
+SIM-01147,Zomato,2025-04-30,Bengaluru,18,20,Fast Food,22,UPI,621.66,69.13,40,32,4.3,0
+SIM-01148,Zomato,2025-10-02,Bengaluru,37,20,Healthy,22,Card,417.05,29.3,30,24,4.6,0
+SIM-01149,Zomato,2025-03-15,Hyderabad,58,2,North Indian,10,Card,582.83,117.06,40,33,4.7,0
+SIM-01150,Zomato,2025-07-04,Hyderabad,18,22,Biryani,8,UPI,560.99,65.95,0,51,2.9,0
+SIM-01151,Swiggy,2025-07-16,Kochi,51,18,Biryani,9,Cash,520.06,99.08,25,22,4.4,0
+SIM-01152,Zomato,2025-10-01,Chennai,21,23,Fast Food,22,UPI,152.01,13.05,20,33,4.1,0
+SIM-01153,Swiggy,2025-09-18,Bengaluru,39,10,Chinese,15,Cash,587.49,106.94,40,53,3.5,0
+SIM-01154,Zomato,2025-06-19,Hyderabad,36,8,Fast Food,20,UPI,351.31,4.37,15,40,4.6,0
+SIM-01155,Swiggy,2025-04-23,Chennai,38,25,South Indian,19,UPI,527.36,34.59,15,31,3.7,0
+SIM-01156,Zomato,2025-05-15,Mumbai,21,25,Biryani,22,UPI,274.12,4.71,30,35,2.9,0
+SIM-01157,Swiggy,2025-05-31,Mumbai,50,5,Fast Food,20,Cash,242.24,1.69,0,38,4.3,0
+SIM-01158,Zomato,2025-03-22,Hyderabad,29,7,Healthy,20,UPI,716.46,144.83,30,51,2.9,0
+SIM-01159,Swiggy,2025-08-17,Hyderabad,51,20,Desserts,23,Cash,276.45,43.6,15,29,2.9,0
+SIM-01160,Swiggy,2025-03-18,Mumbai,46,29,Fast Food,12,UPI,591.92,81.4,30,27,4.8,0
+SIM-01161,Zomato,2025-08-25,Kochi,41,7,Desserts,22,UPI,437.76,51.28,40,24,4.3,0
+SIM-01162,Swiggy,2025-10-02,Hyderabad,31,7,Fast Food,9,UPI,356.98,44.73,25,35,4.1,0
+SIM-01163,Zomato,2025-12-18,Hyderabad,46,28,Biryani,20,UPI,413.28,58.07,15,23,3.9,0
+SIM-01164,Zomato,2025-02-13,Kochi,60,24,South Indian,23,Wallet,224.84,40.89,0,32,3.3,0
+SIM-01165,Zomato,2025-10-05,Mumbai,57,31,Healthy,21,UPI,417.94,54.88,0,28,3.4,0
+SIM-01166,Swiggy,2025-02-01,Hyderabad,57,27,Biryani,21,Card,257.59,42.42,0,44,3.6,0
+SIM-01167,Swiggy,2025-05-04,Bengaluru,27,33,Biryani,16,Card,360.68,22.3,25,29,3.4,0
+SIM-01168,Swiggy,2025-03-06,Chennai,43,6,Fast Food,19,UPI,558.79,120.08,20,38,4.0,0
+SIM-01169,Zomato,2025-03-01,Chennai,35,9,Biryani,19,Card,458.13,3.21,15,22,3.9,0
+SIM-01170,Zomato,2025-03-06,Mumbai,59,8,South Indian,20,Cash,197.67,16.81,15,37,3.9,0
+SIM-01171,Zomato,2025-01-17,Mumbai,58,1,Biryani,20,Card,547.72,106.29,40,25,4.3,0
+SIM-01172,Zomato,2025-10-28,Mumbai,55,27,North Indian,18,Card,418.94,16.64,0,32,4.5,0
+SIM-01173,Swiggy,2025-01-23,Hyderabad,24,23,South Indian,18,Card,338.67,10.53,20,54,4.1,0
+SIM-01174,Swiggy,2025-05-26,Kochi,31,3,Fast Food,16,Card,532.0,42.77,25,42,3.6,0
+SIM-01175,Swiggy,2025-09-13,Mumbai,48,6,Chinese,19,UPI,394.92,37.2,0,33,4.3,0
+SIM-01176,Swiggy,2025-12-28,Kochi,50,6,Chinese,12,Card,245.15,50.34,40,63,4.0,0
+SIM-01177,Swiggy,2025-11-08,Kochi,33,14,Biryani,22,UPI,697.17,128.24,0,26,2.6,0
+SIM-01178,Swiggy,2025-02-20,Kochi,23,15,South Indian,21,Cash,417.41,42.62,30,44,4.2,0
+SIM-01179,Swiggy,2025-12-27,Mumbai,23,10,Biryani,12,Wallet,407.79,87.29,25,20,4.3,0
+SIM-01180,Swiggy,2025-08-27,Chennai,47,32,North Indian,21,Wallet,359.23,50.76,30,32,4.6,0
+SIM-01181,Zomato,2025-03-07,Bengaluru,37,7,Biryani,22,Cash,596.99,114.74,25,24,3.4,0
+SIM-01182,Zomato,2025-06-13,Kochi,39,19,Biryani,15,Card,341.27,18.47,30,38,3.6,0
+SIM-01183,Zomato,2025-12-02,Chennai,53,15,Chinese,12,Cash,188.25,20.25,20,37,3.1,0
+SIM-01184,Swiggy,2025-05-24,Hyderabad,18,13,Biryani,8,UPI,318.2,2.08,25,31,4.7,0
+SIM-01185,Swiggy,2025-03-09,Mumbai,50,28,Biryani,9,UPI,619.02,1.21,30,44,2.9,0
+SIM-01186,Swiggy,2025-11-16,Chennai,29,34,Biryani,22,UPI,544.82,84.56,25,29,3.6,0
+SIM-01187,Swiggy,2025-12-14,Hyderabad,58,0,Chinese,23,UPI,381.75,9.93,25,37,4.1,0
+SIM-01188,Zomato,2025-12-23,Mumbai,59,16,Fast Food,9,Wallet,625.99,75.44,15,43,3.4,0
+SIM-01189,Zomato,2025-12-15,Mumbai,39,4,Biryani,22,Cash,532.19,81.49,15,23,3.6,0
+SIM-01190,Swiggy,2025-11-15,Bengaluru,31,15,South Indian,10,UPI,380.01,2.69,20,27,4.8,0
+SIM-01191,Swiggy,2025-06-15,Mumbai,28,21,Biryani,21,UPI,395.11,39.01,0,34,4.8,0
+SIM-01192,Swiggy,2025-03-12,Chennai,25,14,Chinese,22,Card,469.4,70.65,20,40,4.3,0
+SIM-01193,Swiggy,2025-08-14,Mumbai,60,10,Biryani,18,UPI,295.22,57.79,0,47,4.4,0
+SIM-01194,Zomato,2025-03-22,Kochi,26,10,North Indian,8,Cash,420.68,27.69,25,34,4.0,0
+SIM-01195,Zomato,2025-06-22,Kochi,37,10,North Indian,21,Wallet,466.28,99.94,30,33,4.1,0
+SIM-01196,Zomato,2025-08-28,Mumbai,38,11,Healthy,23,UPI,166.96,31.02,25,28,3.8,0
+SIM-01197,Zomato,2025-12-12,Hyderabad,47,13,Biryani,16,UPI,391.6,56.05,30,39,3.9,0
+SIM-01198,Zomato,2025-04-16,Kochi,54,24,Biryani,14,UPI,374.54,32.29,0,33,3.9,0
+SIM-01199,Zomato,2025-04-02,Mumbai,41,3,Healthy,12,UPI,574.21,89.83,0,34,3.9,0
+SIM-01200,Zomato,2025-09-26,Kochi,50,1,Chinese,20,UPI,143.33,25.74,30,35,4.2,0
